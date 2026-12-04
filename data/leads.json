@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T14:32:46Z",
+  "generated_at": "2026-12-04T06:51:07Z",
   "build_label": "PARTIAL_BUILD",
   "mode": "full_rebuild",
   "county": "Dallas",
   "state": "TX",
   "semantic_verdict": "NEEDS_OPERATOR_REVIEW",
-  "lead_total": 5953,
+  "lead_total": 5955,
   "enrichment_breakdown": {
-    "ENRICHED": 4529,
+    "ENRICHED": 4531,
     "UNENRICHED": 1424
   },
   "pattern_counts": {
@@ -15,33 +15,33 @@
     "code": 103,
     "divorce": 25,
     "estate": 374,
-    "foreclosure": 1858,
+    "foreclosure": 1864,
     "lien": 834,
     "lis_pendens": 47,
     "tax": 3213,
     "title_issue": 2
   },
   "attribute_counts": {
-    "absentee": 1602,
+    "absentee": 1604,
     "out_of_state": 147
   },
   "stack_depth_distribution": {
-    "1": 5474,
-    "2": 459,
+    "1": 5472,
+    "2": 463,
     "3": 18,
     "6": 1,
     "7": 1
   },
   "score_tier_distribution": {
-    "Archive": 857,
+    "Archive": 865,
     "Hot": 19,
-    "Low": 389,
-    "Strong": 612,
-    "Workable": 4076
+    "Low": 381,
+    "Strong": 615,
+    "Workable": 4075
   },
   "deal_path_distribution": {
     "messy_title": 59,
-    "wholesale": 5953
+    "wholesale": 5955
   },
   "records": [
     {
@@ -10757,7 +10757,7 @@
     },
     {
       "lead_id": "lead_parcel_00000178990000000",
-      "scored_lead_id": "scored_aa04df913074fad2",
+      "scored_lead_id": "scored_d7cbf8f3ad870437",
       "primary_parcel_id": "00000178990000000",
       "display_address": "2715 CROSS ST, DALLAS, TX",
       "display_address_street": "2715 CROSS ST",
@@ -10766,18 +10766,22 @@
       "display_address_zip": null,
       "display_owner": "WOFFORD CATHERINE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 55,
-      "display_tier": "Workable",
+      "display_score": 72,
+      "display_tier": "Strong",
       "display_patterns": [
+        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
+        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
+        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
+        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -10790,7 +10794,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+          "rationale": "Multi-signal distress stack; standard wholesale flow."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -10808,11 +10812,15 @@
       "display_owner_mailing": "338 TERRACE DR, DALLAS, TX 75224-2852",
       "display_years_tax_delinquent": 24.8,
       "display_match_confidence": 0,
-      "stack_depth": 1,
+      "stack_depth": 2,
       "score_reasons": [
         {
-          "factor": "base_TAX_FORECLOSURE_NOTICE",
-          "delta": 55
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "stack_depth_2",
+          "delta": 12
         }
       ],
       "evidence_ids": [],
@@ -10820,6 +10828,7 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1011164308",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.762838.zip"
       ],
       "related_records": [],
@@ -16400,27 +16409,31 @@
     },
     {
       "lead_id": "lead_parcel_00000215065000000",
-      "scored_lead_id": "scored_82bb624e6e16268a",
+      "scored_lead_id": "scored_7c6e07b4f3d0da9e",
       "primary_parcel_id": "00000215065000000",
       "display_address": "3918 MARSHALL ST, DALLAS, TX",
       "display_address_street": "3918 MARSHALL ST",
       "display_address_city": "DALLAS",
       "display_address_state": "TX",
       "display_address_zip": null,
-      "display_owner": "TAYLOR HELEN",
+      "display_owner": "TAYLOR HELEN &",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 55,
-      "display_tier": "Workable",
+      "display_score": 72,
+      "display_tier": "Strong",
       "display_patterns": [
+        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
+        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
+        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
+        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -16433,7 +16446,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+          "rationale": "Multi-signal distress stack; standard wholesale flow."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -16451,11 +16464,15 @@
       "display_owner_mailing": "409 ALPINE DR, DESOTO, TX 75115-5275",
       "display_years_tax_delinquent": 19.8,
       "display_match_confidence": 0,
-      "stack_depth": 1,
+      "stack_depth": 2,
       "score_reasons": [
         {
-          "factor": "base_TAX_FORECLOSURE_NOTICE",
-          "delta": 55
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "stack_depth_2",
+          "delta": 12
         }
       ],
       "evidence_ids": [],
@@ -16463,6 +16480,7 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1011201072",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.762838.zip"
       ],
       "related_records": [],
@@ -38580,7 +38598,7 @@
     },
     {
       "lead_id": "lead_parcel_00000320470000000",
-      "scored_lead_id": "scored_2293d8ff7eb7f2f4",
+      "scored_lead_id": "scored_47d929db6613da69",
       "primary_parcel_id": "00000320470000000",
       "display_address": "2115 E OVERTON RD, DALLAS, TX",
       "display_address_street": "2115 E OVERTON RD",
@@ -38589,18 +38607,22 @@
       "display_address_zip": null,
       "display_owner": "MANNINGS MILDRED M",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 55,
-      "display_tier": "Workable",
+      "display_score": 72,
+      "display_tier": "Strong",
       "display_patterns": [
+        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
+        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
+        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
+        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [],
@@ -38611,7 +38633,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+          "rationale": "Multi-signal distress stack; standard wholesale flow."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -38629,11 +38651,15 @@
       "display_owner_mailing": "2115 E OVERTON RD, DALLAS, TX 75216-5712",
       "display_years_tax_delinquent": 10.8,
       "display_match_confidence": 0,
-      "stack_depth": 1,
+      "stack_depth": 2,
       "score_reasons": [
         {
-          "factor": "base_TAX_FORECLOSURE_NOTICE",
-          "delta": 55
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "stack_depth_2",
+          "delta": 12
         }
       ],
       "evidence_ids": [],
@@ -38641,6 +38667,7 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1012441230",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.762838.zip"
       ],
       "related_records": [],
@@ -90087,7 +90114,7 @@
     },
     {
       "lead_id": "lead_parcel_00000645907000000",
-      "scored_lead_id": "scored_8883940d4f89440b",
+      "scored_lead_id": "scored_a8b699b7c10c51fa",
       "primary_parcel_id": "00000645907000000",
       "display_address": "6420 RHAPSODY LN, DALLAS, TX",
       "display_address_street": "6420 RHAPSODY LN",
@@ -90096,7 +90123,7 @@
       "display_address_zip": null,
       "display_owner": "WILLIAMS CHARLES EDWARD",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -90141,10 +90168,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -90172,7 +90195,7 @@
     },
     {
       "lead_id": "lead_parcel_00000646039000000",
-      "scored_lead_id": "scored_1948f78b7f94f744",
+      "scored_lead_id": "scored_76853d8139c51da1",
       "primary_parcel_id": "00000646039000000",
       "display_address": "6319 BOWLING BROOK DR, DALLAS, TX",
       "display_address_street": "6319 BOWLING BROOK DR",
@@ -90181,7 +90204,7 @@
       "display_address_zip": null,
       "display_owner": "WALKER JOHN T",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -90228,10 +90251,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -94696,7 +94715,7 @@
     },
     {
       "lead_id": "lead_parcel_00000675475000000",
-      "scored_lead_id": "scored_848da1c98e7ce3c0",
+      "scored_lead_id": "scored_ef547d1ada2ca3fa",
       "primary_parcel_id": "00000675475000000",
       "display_address": "3441 RUTZ ST, DALLAS, TX",
       "display_address_street": "3441 RUTZ ST",
@@ -94705,18 +94724,22 @@
       "display_address_zip": null,
       "display_owner": "RAMOS SILIVINO",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 55,
-      "display_tier": "Workable",
+      "display_score": 72,
+      "display_tier": "Strong",
       "display_patterns": [
+        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
+        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
+        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
+        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -94729,7 +94752,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+          "rationale": "Multi-signal distress stack; standard wholesale flow."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -94747,11 +94770,15 @@
       "display_owner_mailing": "3439 RUTZ ST, DALLAS, TX 75212-2657",
       "display_years_tax_delinquent": 8.8,
       "display_match_confidence": 0,
-      "stack_depth": 1,
+      "stack_depth": 2,
       "score_reasons": [
         {
-          "factor": "base_TAX_FORECLOSURE_NOTICE",
-          "delta": 55
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "stack_depth_2",
+          "delta": 12
         }
       ],
       "evidence_ids": [],
@@ -94759,6 +94786,7 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1010079686",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.762838.zip"
       ],
       "related_records": [],
@@ -121888,7 +121916,7 @@
     },
     {
       "lead_id": "lead_parcel_00000811093800000",
-      "scored_lead_id": "scored_c2ff483d4414912a",
+      "scored_lead_id": "scored_deb00714e11c8f14",
       "primary_parcel_id": "00000811093800000",
       "display_address": "12502 BURNINGLOG LN, DALLAS, TX",
       "display_address_street": "12502 BURNINGLOG LN",
@@ -121897,8 +121925,8 @@
       "display_address_zip": null,
       "display_owner": "CHIMNEYHILL HOMEOWNERS ASSOCIATION",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -121945,10 +121973,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -126504,6 +126528,78 @@
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.762838.zip"
+      ],
+      "related_records": [],
+      "related_records_count": 0,
+      "has_related_records": false,
+      "related_records_checked": true
+    },
+    {
+      "lead_id": "lead_parcel_00000899747150000",
+      "scored_lead_id": "scored_bb14574218e253b2",
+      "primary_parcel_id": "00000899747150000",
+      "display_address": "12201 C F HAWN FWY, DALLAS, TX",
+      "display_address_street": "12201 C F HAWN FWY",
+      "display_address_city": "DALLAS",
+      "display_address_state": "TX",
+      "display_address_zip": null,
+      "display_owner": "LINAT LOGISTICS LLC",
+      "display_owner_type": "ENTITY",
+      "display_score": 60,
+      "display_tier": "Workable",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_doc_types": [
+        "sheriff_sale"
+      ],
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_owner_mailing_address": "8068 PARK LN",
+      "display_owner_mailing_city": "DALLAS",
+      "display_owner_mailing_state": "TX",
+      "display_owner_mailing_zip": "752310000",
+      "display_owner_mailing": "8068 PARK LN, DALLAS, TX 75231-0000",
+      "display_years_tax_delinquent": 0.8,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        }
+      ],
+      "evidence_ids": [],
+      "primary_event_date": "2027-01-05",
+      "review_flags": [],
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1011432452"
       ],
       "related_records": [],
       "related_records_count": 0,
@@ -138009,17 +138105,9 @@
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/331590495"
       ],
-      "related_records": [
-        {
-          "tier": 4,
-          "doc_type": "CONTRACT OF SALE",
-          "recorded_date": "11/4/2026",
-          "doc_number": "202600237078",
-          "detail_url": null
-        }
-      ],
-      "related_records_count": 1,
-      "has_related_records": true,
+      "related_records": [],
+      "related_records_count": 0,
+      "has_related_records": false,
       "related_records_checked": true
     },
     {
@@ -138901,7 +138989,7 @@
     },
     {
       "lead_id": "lead_parcel_00C43550000000105",
-      "scored_lead_id": "scored_45fbb8637b5d0d8b",
+      "scored_lead_id": "scored_b1e2b22baa362357",
       "primary_parcel_id": "00C43550000000105",
       "display_address": "4208 LIVE OAK ST, DALLAS, TX",
       "display_address_street": "4208 LIVE OAK ST",
@@ -138910,8 +138998,8 @@
       "display_address_zip": null,
       "display_owner": "4208 LIVE OAK 105 LLC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -138957,10 +139045,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -139426,7 +139510,7 @@
     },
     {
       "lead_id": "lead_parcel_00C55130000G00111",
-      "scored_lead_id": "scored_c9dc38974dffdecb",
+      "scored_lead_id": "scored_bb4137f639e66426",
       "primary_parcel_id": "00C55130000G00111",
       "display_address": "10209 REGAL OAKS DR, DALLAS, TX",
       "display_address_street": "10209 REGAL OAKS DR",
@@ -139435,8 +139519,8 @@
       "display_address_zip": null,
       "display_owner": "HUYNH STEVEN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -139480,10 +139564,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -151882,6 +151962,78 @@
       "related_records_checked": false
     },
     {
+      "lead_id": "lead_parcel_20000500000380100",
+      "scored_lead_id": "scored_1070d5022bfe0254",
+      "primary_parcel_id": "20000500000380100",
+      "display_address": "122 S HAMPTON RD, DESOTO, TX",
+      "display_address_street": "122 S HAMPTON RD",
+      "display_address_city": "DESOTO",
+      "display_address_state": "TX",
+      "display_address_zip": null,
+      "display_owner": "TRAXION HOLDINGS LLC",
+      "display_owner_type": "ENTITY",
+      "display_score": 60,
+      "display_tier": "Workable",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_doc_types": [
+        "sheriff_sale"
+      ],
+      "display_attributes": [
+        "absentee"
+      ],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_is_absentee_owner": true,
+      "display_is_out_of_state_owner": false,
+      "display_owner_mailing_address": "1215 WHISPERING OAKS DR",
+      "display_owner_mailing_city": "DESOTO",
+      "display_owner_mailing_state": "TX",
+      "display_owner_mailing_zip": "751157410",
+      "display_owner_mailing": "1215 WHISPERING OAKS DR, DESOTO, TX 75115-7410",
+      "display_years_tax_delinquent": 2.8,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        }
+      ],
+      "evidence_ids": [],
+      "primary_event_date": null,
+      "review_flags": [],
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1011163399"
+      ],
+      "related_records": [],
+      "related_records_count": 0,
+      "has_related_records": false,
+      "related_records_checked": false
+    },
+    {
       "lead_id": "lead_parcel_200013500B0140000",
       "scored_lead_id": "scored_b481b4e4cb461903",
       "primary_parcel_id": "200013500B0140000",
@@ -152170,7 +152322,7 @@
     },
     {
       "lead_id": "lead_parcel_200059500B0090000",
-      "scored_lead_id": "scored_54062dba9144c7a6",
+      "scored_lead_id": "scored_f63cf3c39696e3da",
       "primary_parcel_id": "200059500B0090000",
       "display_address": "204 BRIGHTON DR, DESOTO, TX",
       "display_address_street": "204 BRIGHTON DR",
@@ -152179,8 +152331,8 @@
       "display_address_zip": null,
       "display_owner": "COGMON WILLIAM F",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -152224,10 +152376,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -152244,7 +152392,7 @@
     },
     {
       "lead_id": "lead_parcel_200059500B0190000",
-      "scored_lead_id": "scored_1bbe467ec3f87c18",
+      "scored_lead_id": "scored_969410e4ea92b43d",
       "primary_parcel_id": "200059500B0190000",
       "display_address": "233 WELLINGTON DR, DESOTO, TX",
       "display_address_street": "233 WELLINGTON DR",
@@ -152253,8 +152401,8 @@
       "display_address_zip": null,
       "display_owner": "WILSON JUSTIN JERMAIN SR",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -152298,10 +152446,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -164492,7 +164636,7 @@
     },
     {
       "lead_id": "lead_parcel_26012420070180000",
-      "scored_lead_id": "scored_672b6417a3c2382c",
+      "scored_lead_id": "scored_7a3055819c440496",
       "primary_parcel_id": "26012420070180000",
       "display_address": "2809 GAYLE DR, GARLAND (DALLAS CO), TX",
       "display_address_street": "2809 GAYLE DR",
@@ -164501,7 +164645,7 @@
       "display_address_zip": null,
       "display_owner": "DOAN DONG THI",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -164546,10 +164690,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -171407,7 +171547,7 @@
     },
     {
       "lead_id": "lead_parcel_26404520040160000",
-      "scored_lead_id": "scored_a8b3206e6b57371c",
+      "scored_lead_id": "scored_f37ce8f5d2b7a94d",
       "primary_parcel_id": "26404520040160000",
       "display_address": "1410 FRIO LN, GARLAND (DALLAS CO), TX",
       "display_address_street": "1410 FRIO LN",
@@ -171416,7 +171556,7 @@
       "display_address_zip": null,
       "display_owner": "ARRIAGA HENRY T",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -171461,10 +171601,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -186309,7 +186445,7 @@
     },
     {
       "lead_id": "lead_parcel_28251500010040000",
-      "scored_lead_id": "scored_5446b78b8bfce034",
+      "scored_lead_id": "scored_dcf82d29c724e564",
       "primary_parcel_id": "28251500010040000",
       "display_address": "917 NE 31ST ST, GRAND PRAIRIE (DALLAS CO), TX",
       "display_address_street": "917 NE 31ST ST",
@@ -186318,7 +186454,7 @@
       "display_address_zip": null,
       "display_owner": "ZAVALA RITA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -186363,10 +186499,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -193100,7 +193232,7 @@
     },
     {
       "lead_id": "lead_parcel_32345500140260000",
-      "scored_lead_id": "scored_1d48e5b7b088f808",
+      "scored_lead_id": "scored_e8a861672a9d3393",
       "primary_parcel_id": "32345500140260000",
       "display_address": "3503 W BANGOR CT, IRVING, TX",
       "display_address_street": "3503 W BANGOR CT",
@@ -193109,7 +193241,7 @@
       "display_address_zip": null,
       "display_owner": "DAVIS CYNTHIA M",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -193156,10 +193288,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -202370,7 +202498,7 @@
     },
     {
       "lead_id": "lead_parcel_360679000T0160000",
-      "scored_lead_id": "scored_4b484fdaf9d20a40",
+      "scored_lead_id": "scored_5ee5f24406dc1be4",
       "primary_parcel_id": "360679000T0160000",
       "display_address": "2823 HILLVIEW LN, LANCASTER, TX",
       "display_address_street": "2823 HILLVIEW LN",
@@ -202379,8 +202507,8 @@
       "display_address_zip": null,
       "display_owner": "E67 AGENCY LLC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -202424,10 +202552,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -210613,7 +210737,7 @@
     },
     {
       "lead_id": "lead_parcel_381108900C0010000",
-      "scored_lead_id": "scored_ba357ca4b51fd664",
+      "scored_lead_id": "scored_968725617773f3bc",
       "primary_parcel_id": "381108900C0010000",
       "display_address": "2937 MEADOWLARK DR, MESQUITE (DALLAS CO), TX",
       "display_address_street": "2937 MEADOWLARK DR",
@@ -210622,8 +210746,8 @@
       "display_address_zip": null,
       "display_owner": "MURILLO LAURA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -210667,10 +210791,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -222282,7 +222402,7 @@
     },
     {
       "lead_id": "lead_parcel_440143500D0100000",
-      "scored_lead_id": "scored_b4273d17e7d9eefb",
+      "scored_lead_id": "scored_f43adf9d7c3fe3bc",
       "primary_parcel_id": "440143500D0100000",
       "display_address": "6505 TOSCANO DR, ROWLETT (DALLAS CO), TX",
       "display_address_street": "6505 TOSCANO DR",
@@ -222291,8 +222411,8 @@
       "display_address_zip": null,
       "display_owner": "NWAOZUZU FIDELIS CHIEMEZIE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -222336,10 +222456,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -387534,7 +387650,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600234050",
-      "scored_lead_id": "scored_9fc94d2c7dafed92",
+      "scored_lead_id": "scored_2bf852347e758cd0",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -387543,7 +387659,7 @@
       "display_address_zip": null,
       "display_owner": "JOHN C. BOYKIN AND WIFE BEVERLY BOYKIN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "foreclosure"
@@ -387584,12 +387700,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-02",
       "review_flags": [],
@@ -387604,7 +387715,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600234171",
-      "scored_lead_id": "scored_33f194614713e694",
+      "scored_lead_id": "scored_d97abff9628dee17",
       "primary_parcel_id": null,
       "display_address": "1142 Holford Drive, TX",
       "display_address_street": "1142 Holford Drive",
@@ -387613,7 +387724,7 @@
       "display_address_zip": null,
       "display_owner": "RIVES GREGORY CECIL",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -387658,10 +387769,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -387681,7 +387788,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600234472",
-      "scored_lead_id": "scored_e20e90644be05325",
+      "scored_lead_id": "scored_82aa82f2a4cdc651",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -387690,7 +387797,7 @@
       "display_address_zip": null,
       "display_owner": "appointment_of_substitute_trustee against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "foreclosure"
@@ -387731,12 +387838,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-02",
       "review_flags": [
@@ -387754,7 +387856,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600234827",
-      "scored_lead_id": "scored_f7850d794215ee5c",
+      "scored_lead_id": "scored_94e47783160daa57",
       "primary_parcel_id": null,
       "display_address": "2309 Franklin Dr, TX",
       "display_address_street": "2309 Franklin Dr",
@@ -387763,8 +387865,8 @@
       "display_address_zip": null,
       "display_owner": "RICHARDS ELECTRICAL SERVICES INC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -387808,10 +387910,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -387828,7 +387926,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600234937",
-      "scored_lead_id": "scored_e085ecf5a21de758",
+      "scored_lead_id": "scored_5501321e6f54940e",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -387837,7 +387935,7 @@
       "display_address_zip": null,
       "display_owner": "trustees_deed_upon_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
@@ -387882,10 +387980,6 @@
         {
           "factor": "base_TRUSTEES_DEED_UPON_SALE",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
