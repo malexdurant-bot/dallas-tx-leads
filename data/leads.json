@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:37:25Z",
+  "generated_at": "2026-12-07T06:27:46Z",
   "build_label": "PARTIAL_BUILD",
   "mode": "full_rebuild",
   "county": "Dallas",
@@ -33,9 +33,9 @@
     "7": 1
   },
   "score_tier_distribution": {
-    "Archive": 839,
+    "Archive": 841,
     "Hot": 3,
-    "Low": 339,
+    "Low": 337,
     "Strong": 534,
     "Workable": 3204
   },
@@ -1016,7 +1016,7 @@
     },
     {
       "lead_id": "lead_parcel_00000139945000000",
-      "scored_lead_id": "scored_500f4926b9237073",
+      "scored_lead_id": "scored_09569073084a1161",
       "primary_parcel_id": "00000139945000000",
       "display_address": "4615 LINDSLEY AVE, DALLAS, TX",
       "display_address_street": "4615 LINDSLEY AVE",
@@ -1025,7 +1025,7 @@
       "display_address_zip": null,
       "display_owner": "ALVAREZ JULIANA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
+      "display_score": 67,
       "display_tier": "Strong",
       "display_patterns": [
         "estate",
@@ -1080,10 +1080,6 @@
         {
           "factor": "stack_depth_2",
           "delta": 12
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -44120,7 +44116,7 @@
     },
     {
       "lead_id": "lead_parcel_00000405040000000",
-      "scored_lead_id": "scored_4bc0a7336051a359",
+      "scored_lead_id": "scored_310d4b58d1103566",
       "primary_parcel_id": "00000405040000000",
       "display_address": "5480 LA SIERRA DR, DALLAS, TX",
       "display_address_street": "5480 LA SIERRA DR",
@@ -44129,8 +44125,8 @@
       "display_address_zip": null,
       "display_owner": "ABACUS ENVIRONMENT INC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -44176,10 +44172,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -67876,7 +67868,7 @@
     },
     {
       "lead_id": "lead_parcel_00000560188000000",
-      "scored_lead_id": "scored_022838edea76caa9",
+      "scored_lead_id": "scored_6d6a644d16817ea2",
       "primary_parcel_id": "00000560188000000",
       "display_address": "7142 BRAMLETT DR, DALLAS, TX",
       "display_address_street": "7142 BRAMLETT DR",
@@ -67885,7 +67877,7 @@
       "display_address_zip": null,
       "display_owner": "DEVALADEZ ROSALINA ALDAPE SANDOVAL",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -67930,10 +67922,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -169280,7 +169268,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "751460000",
       "display_owner_mailing": "638 PIERSON ST, LANCASTER, TX 75146-0000",
-      "display_years_tax_delinquent": 23.4,
+      "display_years_tax_delinquent": 23.5,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -320832,7 +320820,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600237723",
-      "scored_lead_id": "scored_7dea9dba44f19008",
+      "scored_lead_id": "scored_8ed3b889a0d18b13",
       "primary_parcel_id": null,
       "display_address": "2217 Harwood Rd, TX",
       "display_address_street": "2217 Harwood Rd",
@@ -320841,8 +320829,8 @@
       "display_address_zip": null,
       "display_owner": "REVITALU INTERNATIONAL LLC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -320886,10 +320874,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
