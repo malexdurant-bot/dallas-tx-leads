@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T08:34:34Z",
+  "generated_at": "2026-12-11T12:25:59Z",
   "build_label": "PARTIAL_BUILD",
   "mode": "full_rebuild",
   "county": "Dallas",
   "state": "TX",
   "semantic_verdict": "NEEDS_OPERATOR_REVIEW",
-  "lead_total": 4933,
+  "lead_total": 4934,
   "enrichment_breakdown": {
-    "ENRICHED": 3953,
+    "ENRICHED": 3954,
     "UNENRICHED": 980
   },
   "pattern_counts": {
@@ -15,33 +15,33 @@
     "code": 103,
     "divorce": 22,
     "estate": 356,
-    "foreclosure": 823,
+    "foreclosure": 817,
     "lien": 767,
     "lis_pendens": 46,
     "tax": 3212,
     "title_issue": 2
   },
   "attribute_counts": {
-    "absentee": 1452,
+    "absentee": 1451,
     "out_of_state": 125
   },
   "stack_depth_distribution": {
-    "1": 4543,
-    "2": 386,
+    "1": 4551,
+    "2": 379,
     "3": 2,
     "6": 1,
     "7": 1
   },
   "score_tier_distribution": {
-    "Archive": 873,
+    "Archive": 876,
     "Hot": 2,
-    "Low": 311,
-    "Strong": 545,
-    "Workable": 3202
+    "Low": 308,
+    "Strong": 538,
+    "Workable": 3210
   },
   "deal_path_distribution": {
     "messy_title": 58,
-    "wholesale": 4933
+    "wholesale": 4934
   },
   "records": [
     {
@@ -9611,6 +9611,76 @@
       "related_records_checked": false
     },
     {
+      "lead_id": "lead_parcel_00000177682000000",
+      "scored_lead_id": "scored_bef4bf716b29bd63",
+      "primary_parcel_id": "00000177682000000",
+      "display_address": "4120 CARL ST, DALLAS, TX",
+      "display_address_street": "4120 CARL ST",
+      "display_address_city": "DALLAS",
+      "display_address_state": "TX",
+      "display_address_zip": null,
+      "display_owner": "BARRIOS JOSE LUIS &",
+      "display_owner_type": "INDIVIDUAL",
+      "display_score": 60,
+      "display_tier": "Workable",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_doc_types": [
+        "sheriff_sale"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_owner_mailing_address": "4120  CARL ST",
+      "display_owner_mailing_city": "DALLAS",
+      "display_owner_mailing_state": "TX",
+      "display_owner_mailing_zip": "752100000",
+      "display_owner_mailing": "4120  CARL ST, DALLAS, TX 75210-0000",
+      "display_years_tax_delinquent": 1.9,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        }
+      ],
+      "evidence_ids": [],
+      "primary_event_date": null,
+      "review_flags": [],
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1011159280"
+      ],
+      "related_records": [],
+      "related_records_count": 0,
+      "has_related_records": false,
+      "related_records_checked": false
+    },
+    {
       "lead_id": "lead_parcel_00000177706000000",
       "scored_lead_id": "scored_9d67781e30a82801",
       "primary_parcel_id": "00000177706000000",
@@ -9978,7 +10048,7 @@
     },
     {
       "lead_id": "lead_parcel_00000178990000000",
-      "scored_lead_id": "scored_d7cbf8f3ad870437",
+      "scored_lead_id": "scored_aa04df913074fad2",
       "primary_parcel_id": "00000178990000000",
       "display_address": "2715 CROSS ST, DALLAS, TX",
       "display_address_street": "2715 CROSS ST",
@@ -9987,22 +10057,18 @@
       "display_address_zip": null,
       "display_owner": "WOFFORD CATHERINE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -10015,7 +10081,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -10033,15 +10099,11 @@
       "display_owner_mailing": "338 TERRACE DR, DALLAS, TX 75224-2852",
       "display_years_tax_delinquent": 24.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
@@ -10049,7 +10111,6 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1011164308",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -11951,7 +12012,7 @@
     },
     {
       "lead_id": "lead_parcel_00000181204000000",
-      "scored_lead_id": "scored_7046924fd49f6d1a",
+      "scored_lead_id": "scored_698f016ffd15ac01",
       "primary_parcel_id": "00000181204000000",
       "display_address": "2814 FRAZIER ST, DALLAS, TX",
       "display_address_street": "2814 FRAZIER ST",
@@ -11960,22 +12021,18 @@
       "display_address_zip": null,
       "display_owner": "FARMER MARSHALL",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [],
@@ -11986,7 +12043,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -12004,23 +12061,18 @@
       "display_owner_mailing": "2814 FRAZIER ST, DALLAS, TX 75210-1633",
       "display_years_tax_delinquent": 9.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
+      "primary_event_date": "2026-02-01",
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1009240514",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -15264,31 +15316,27 @@
     },
     {
       "lead_id": "lead_parcel_00000215065000000",
-      "scored_lead_id": "scored_7c6e07b4f3d0da9e",
+      "scored_lead_id": "scored_82bb624e6e16268a",
       "primary_parcel_id": "00000215065000000",
       "display_address": "3918 MARSHALL ST, DALLAS, TX",
       "display_address_street": "3918 MARSHALL ST",
       "display_address_city": "DALLAS",
       "display_address_state": "TX",
       "display_address_zip": null,
-      "display_owner": "TAYLOR HELEN &",
+      "display_owner": "TAYLOR HELEN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -15301,7 +15349,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -15319,15 +15367,11 @@
       "display_owner_mailing": "409 ALPINE DR, DESOTO, TX 75115-5275",
       "display_years_tax_delinquent": 19.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
@@ -15335,7 +15379,6 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1011201072",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -22347,7 +22390,7 @@
     },
     {
       "lead_id": "lead_parcel_00000260581000000",
-      "scored_lead_id": "scored_6baad8be96e9e938",
+      "scored_lead_id": "scored_1b2f66eec826eb94",
       "primary_parcel_id": "00000260581000000",
       "display_address": "130 N WILLOMET AVE, DALLAS, TX",
       "display_address_street": "130 N WILLOMET AVE",
@@ -22356,7 +22399,7 @@
       "display_address_zip": null,
       "display_owner": "JONES JAMES DAVID",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -22401,10 +22444,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -41539,7 +41578,7 @@
     },
     {
       "lead_id": "lead_parcel_00000362782000000",
-      "scored_lead_id": "scored_5ba2f50dd8383784",
+      "scored_lead_id": "scored_14e6c0165eb06eac",
       "primary_parcel_id": "00000362782000000",
       "display_address": "3502 GRAFTON AVE, DALLAS, TX",
       "display_address_street": "3502 GRAFTON AVE",
@@ -41548,22 +41587,18 @@
       "display_address_zip": null,
       "display_owner": "MAGANA REBECCA  R EST OF",
       "display_owner_type": "ESTATE",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [],
@@ -41574,7 +41609,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -41592,23 +41627,18 @@
       "display_owner_mailing": "3502 GRAFTON AVE, DALLAS, TX 75211-6025",
       "display_years_tax_delinquent": 4.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
+      "primary_event_date": "2026-02-01",
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1009158795",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -53601,7 +53631,7 @@
     },
     {
       "lead_id": "lead_parcel_00000470938000000",
-      "scored_lead_id": "scored_ecc326d7511ee105",
+      "scored_lead_id": "scored_0fc3e85f03d4b424",
       "primary_parcel_id": "00000470938000000",
       "display_address": "712 RYAN RD, DALLAS, TX",
       "display_address_street": "712 RYAN RD",
@@ -53610,22 +53640,18 @@
       "display_address_zip": null,
       "display_owner": "GONZALES JOEL &",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [],
@@ -53636,7 +53662,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -53654,23 +53680,18 @@
       "display_owner_mailing": "712 RYAN RD, DALLAS, TX 75224-3451",
       "display_years_tax_delinquent": 3.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
+      "primary_event_date": "2026-02-01",
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1013700537",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -62767,7 +62788,7 @@
     },
     {
       "lead_id": "lead_parcel_00000513778000000",
-      "scored_lead_id": "scored_5a584c69accd5c13",
+      "scored_lead_id": "scored_0d3ef428957b8399",
       "primary_parcel_id": "00000513778000000",
       "display_address": "2160 ARDEN RD, DALLAS, TX",
       "display_address_street": "2160 ARDEN RD",
@@ -62776,18 +62797,22 @@
       "display_address_zip": null,
       "display_owner": "YAHWEH CONSTRUCTION",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 55,
-      "display_tier": "Workable",
+      "display_score": 72,
+      "display_tier": "Strong",
       "display_patterns": [
+        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
+        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
+        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
+        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -62800,7 +62825,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+          "rationale": "Multi-signal distress stack; standard wholesale flow."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -62818,11 +62843,15 @@
       "display_owner_mailing": "1121 W JEFFERSON BLVD, DALLAS, TX 75208-5145",
       "display_years_tax_delinquent": 23.9,
       "display_match_confidence": 0,
-      "stack_depth": 1,
+      "stack_depth": 2,
       "score_reasons": [
         {
-          "factor": "base_TAX_FORECLOSURE_NOTICE",
-          "delta": 55
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "stack_depth_2",
+          "delta": 12
         }
       ],
       "evidence_ids": [],
@@ -62830,6 +62859,7 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1010373774",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -78154,7 +78184,7 @@
     },
     {
       "lead_id": "lead_parcel_00000640466900000",
-      "scored_lead_id": "scored_89865b0e5ad88b64",
+      "scored_lead_id": "scored_a24cd8b6e835aa3b",
       "primary_parcel_id": "00000640466900000",
       "display_address": "2811 PERSIMMON RD, DALLAS, TX",
       "display_address_street": "2811 PERSIMMON RD",
@@ -78163,18 +78193,22 @@
       "display_address_zip": null,
       "display_owner": "AMADO MARLENE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 55,
-      "display_tier": "Workable",
+      "display_score": 72,
+      "display_tier": "Strong",
       "display_patterns": [
+        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
+        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
+        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
+        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -78187,7 +78221,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+          "rationale": "Multi-signal distress stack; standard wholesale flow."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -78205,11 +78239,15 @@
       "display_owner_mailing": "6219 DENHAM DR, DALLAS, TX 75217-5017",
       "display_years_tax_delinquent": 3.9,
       "display_match_confidence": 0,
-      "stack_depth": 1,
+      "stack_depth": 2,
       "score_reasons": [
         {
-          "factor": "base_TAX_FORECLOSURE_NOTICE",
-          "delta": 55
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "stack_depth_2",
+          "delta": 12
         }
       ],
       "evidence_ids": [],
@@ -78217,6 +78255,7 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1011422116",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -81568,7 +81607,7 @@
     },
     {
       "lead_id": "lead_parcel_00000647032000000",
-      "scored_lead_id": "scored_fa0d03d05942c22d",
+      "scored_lead_id": "scored_05680e81844f6408",
       "primary_parcel_id": "00000647032000000",
       "display_address": "1674 WAGON WHEELS TRL, DALLAS, TX",
       "display_address_street": "1674 WAGON WHEELS TRL",
@@ -81577,22 +81616,18 @@
       "display_address_zip": null,
       "display_owner": "TAYLOR CREOLA M",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [],
@@ -81603,7 +81638,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -81621,23 +81656,18 @@
       "display_owner_mailing": "1674 WAGON WHEELS TRL, DALLAS, TX 75241-1353",
       "display_years_tax_delinquent": 3.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
+      "primary_event_date": "2026-02-01",
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1011565398",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -93401,7 +93431,7 @@
     },
     {
       "lead_id": "lead_parcel_00000706291000000",
-      "scored_lead_id": "scored_b1363a34f4d3c2c7",
+      "scored_lead_id": "scored_cb397898cd04fed7",
       "primary_parcel_id": "00000706291000000",
       "display_address": "7335 ROYAL CIR, DALLAS, TX",
       "display_address_street": "7335 ROYAL CIR",
@@ -93410,18 +93440,22 @@
       "display_address_zip": null,
       "display_owner": "DALLAS PREMIER INVESTMENT",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 55,
-      "display_tier": "Workable",
+      "display_score": 72,
+      "display_tier": "Strong",
       "display_patterns": [
+        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
+        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
+        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
+        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -93434,7 +93468,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+          "rationale": "Multi-signal distress stack; standard wholesale flow."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -93452,11 +93486,15 @@
       "display_owner_mailing": "552 ENGLAND ST, FATE, TX 75189-8602",
       "display_years_tax_delinquent": 3.9,
       "display_match_confidence": 0,
-      "stack_depth": 1,
+      "stack_depth": 2,
       "score_reasons": [
         {
-          "factor": "base_TAX_FORECLOSURE_NOTICE",
-          "delta": 55
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "stack_depth_2",
+          "delta": 12
         }
       ],
       "evidence_ids": [],
@@ -93464,6 +93502,7 @@
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1010410084",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -94950,7 +94989,7 @@
     },
     {
       "lead_id": "lead_parcel_00000721681000000",
-      "scored_lead_id": "scored_383deb2c48e111ce",
+      "scored_lead_id": "scored_ba4f63864e66e5fb",
       "primary_parcel_id": "00000721681000000",
       "display_address": "2728 MAGNA VISTA DR, DALLAS, TX",
       "display_address_street": "2728 MAGNA VISTA DR",
@@ -94959,22 +94998,18 @@
       "display_address_zip": null,
       "display_owner": "MUTUAL FREEDOM",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -94987,7 +95022,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -95005,23 +95040,18 @@
       "display_owner_mailing": "PO BOX 173, ELKHART, TX 75839-0173",
       "display_years_tax_delinquent": 4.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
+      "primary_event_date": "2026-02-01",
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1013895874",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -108911,6 +108941,76 @@
       "related_records_checked": true
     },
     {
+      "lead_id": "lead_parcel_00000805696000000",
+      "scored_lead_id": "scored_ec8e9d24b0b71b0c",
+      "primary_parcel_id": "00000805696000000",
+      "display_address": "203 S TILLERY ST, DALLAS, TX",
+      "display_address_street": "203 S TILLERY ST",
+      "display_address_city": "DALLAS",
+      "display_address_state": "TX",
+      "display_address_zip": null,
+      "display_owner": "LUNA HECTOR M",
+      "display_owner_type": "INDIVIDUAL",
+      "display_score": 60,
+      "display_tier": "Workable",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_doc_types": [
+        "sheriff_sale"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_owner_mailing_address": "203 S TILLERY AVE",
+      "display_owner_mailing_city": "DALLAS",
+      "display_owner_mailing_state": "TX",
+      "display_owner_mailing_zip": "752113921",
+      "display_owner_mailing": "203 S TILLERY AVE, DALLAS, TX 75211-3921",
+      "display_years_tax_delinquent": 3.9,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        }
+      ],
+      "evidence_ids": [],
+      "primary_event_date": null,
+      "review_flags": [],
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1011152264"
+      ],
+      "related_records": [],
+      "related_records_count": 0,
+      "has_related_records": false,
+      "related_records_checked": false
+    },
+    {
       "lead_id": "lead_parcel_00000805900000000",
       "scored_lead_id": "scored_f9d21b7b2a6a125d",
       "primary_parcel_id": "00000805900000000",
@@ -111676,7 +111776,7 @@
     },
     {
       "lead_id": "lead_parcel_00000820785300000",
-      "scored_lead_id": "scored_8e344b2c138792ff",
+      "scored_lead_id": "scored_99afbbc8ad9c36b1",
       "primary_parcel_id": "00000820785300000",
       "display_address": "9501 RED WILLOW LN, DALLAS, TX",
       "display_address_street": "9501 RED WILLOW LN",
@@ -111685,22 +111785,18 @@
       "display_address_zip": null,
       "display_owner": "SHELTON CARL L EST OF",
       "display_owner_type": "ESTATE",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [],
@@ -111711,7 +111807,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -111729,23 +111825,18 @@
       "display_owner_mailing": "9501 RED WILLOW LN, DALLAS, TX 75249-1319",
       "display_years_tax_delinquent": 3.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
+      "primary_event_date": "2026-02-01",
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1013898803",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -116902,7 +116993,7 @@
     },
     {
       "lead_id": "lead_parcel_00676400020280000",
-      "scored_lead_id": "scored_0023b0c264155d58",
+      "scored_lead_id": "scored_d790a0cb460f7379",
       "primary_parcel_id": "00676400020280000",
       "display_address": "10333 WOODLEAF DR, DALLAS, TX",
       "display_address_street": "10333 WOODLEAF DR",
@@ -116911,22 +117002,18 @@
       "display_address_zip": null,
       "display_owner": "MARSAW TERRY L",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [],
@@ -116937,7 +117024,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -116955,23 +117042,18 @@
       "display_owner_mailing": "10333 WOODLEAF DR, DALLAS, TX 75227-7618",
       "display_years_tax_delinquent": 8.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
+      "primary_event_date": "2026-02-01",
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1010234134",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -134312,78 +134394,6 @@
       "related_records_checked": false
     },
     {
-      "lead_id": "lead_parcel_20067500070010000",
-      "scored_lead_id": "scored_ec6832921b0bc063",
-      "primary_parcel_id": "20067500070010000",
-      "display_address": "300 WOODBROOK DR, DESOTO, TX",
-      "display_address_street": "300 WOODBROOK DR",
-      "display_address_city": "DESOTO",
-      "display_address_state": "TX",
-      "display_address_zip": null,
-      "display_owner": "OWENS NANCY LEE &",
-      "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
-      "display_tier": "Workable",
-      "display_patterns": [
-        "foreclosure"
-      ],
-      "stack_contrib_patterns": [
-        "foreclosure"
-      ],
-      "display_pattern_set": [
-        "foreclosure"
-      ],
-      "display_doc_types": [
-        "sheriff_sale"
-      ],
-      "display_attributes": [
-        "absentee"
-      ],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "APPROVED_FOR_DASHBOARD",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_is_absentee_owner": true,
-      "display_is_out_of_state_owner": false,
-      "display_owner_mailing_address": "7111 CORONADO AVE",
-      "display_owner_mailing_city": "DALLAS",
-      "display_owner_mailing_state": "TX",
-      "display_owner_mailing_zip": "752144210",
-      "display_owner_mailing": "7111 CORONADO AVE, DALLAS, TX 75214-4210",
-      "display_years_tax_delinquent": 7.9,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        }
-      ],
-      "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
-      "review_flags": [],
-      "enrichment_status": "ENRICHED",
-      "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1011291137"
-      ],
-      "related_records": [],
-      "related_records_count": 0,
-      "has_related_records": false,
-      "related_records_checked": false
-    },
-    {
       "lead_id": "lead_parcel_20069150220070000",
       "scored_lead_id": "scored_266523c6ec1f8f3f",
       "primary_parcel_id": "20069150220070000",
@@ -134529,7 +134539,7 @@
     },
     {
       "lead_id": "lead_parcel_20073400030070000",
-      "scored_lead_id": "scored_10e34d35e1923b4b",
+      "scored_lead_id": "scored_1bd44c77fb8712e7",
       "primary_parcel_id": "20073400030070000",
       "display_address": "1125 POST OAK LN, DESOTO, TX",
       "display_address_street": "1125 POST OAK LN",
@@ -134538,22 +134548,18 @@
       "display_address_zip": null,
       "display_owner": "LIBERTY REALTY GROUP &",
       "display_owner_type": "ENTITY",
-      "display_score": 72,
-      "display_tier": "Strong",
+      "display_score": 55,
+      "display_tier": "Workable",
       "display_patterns": [
-        "foreclosure",
         "tax"
       ],
       "stack_contrib_patterns": [
-        "foreclosure",
         "tax"
       ],
       "display_pattern_set": [
-        "foreclosure",
         "tax"
       ],
       "display_doc_types": [
-        "sheriff_sale",
         "tax_foreclosure_notice"
       ],
       "display_attributes": [
@@ -134566,7 +134572,7 @@
         {
           "path": "wholesale",
           "confidence": "moderate",
-          "rationale": "Multi-signal distress stack; standard wholesale flow."
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
         }
       ],
       "display_title_complexity_tier": "None",
@@ -134584,23 +134590,18 @@
       "display_owner_mailing": "3619 OVID AVE, DALLAS, TX 75224-4139",
       "display_years_tax_delinquent": 9.9,
       "display_match_confidence": 0,
-      "stack_depth": 2,
+      "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_SHERIFF_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "stack_depth_2",
-          "delta": 12
+          "factor": "base_TAX_FORECLOSURE_NOTICE",
+          "delta": 55
         }
       ],
       "evidence_ids": [],
-      "primary_event_date": "2027-01-05",
+      "primary_event_date": "2026-02-01",
       "review_flags": [],
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/?uid=1011231311",
         "https://www.dallascounty.org/Assets/uploads/docs/tax/trw/trwfile.764025.zip"
       ],
       "related_records": [],
@@ -189719,7 +189720,7 @@
     },
     {
       "lead_id": "lead_parcel_500195400M0210000",
-      "scored_lead_id": "scored_dad865d644fdc1db",
+      "scored_lead_id": "scored_a550d3e564d9da14",
       "primary_parcel_id": "500195400M0210000",
       "display_address": "2907 BALLEYWOOD DR, SEAGOVILLE (DALLAS CO), TX",
       "display_address_street": "2907 BALLEYWOOD DR",
@@ -189728,8 +189729,8 @@
       "display_address_zip": null,
       "display_owner": "EATON LAURA KELETA AKA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -189776,10 +189777,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -325567,7 +325564,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240860",
-      "scored_lead_id": "scored_799c94eb601814bf",
+      "scored_lead_id": "scored_0b13c7bdfe7956f0",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -325576,7 +325573,7 @@
       "display_address_zip": null,
       "display_owner": "trustees_deed_upon_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
@@ -325621,10 +325618,6 @@
         {
           "factor": "base_TRUSTEES_DEED_UPON_SALE",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -325644,7 +325637,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240868",
-      "scored_lead_id": "scored_c2aeaa8ed4284d31",
+      "scored_lead_id": "scored_b2a1d5626c7bb768",
       "primary_parcel_id": null,
       "display_address": "3322 SPRING MEADOW LN, GRAND PRAIRIE (DALLAS CO), TX",
       "display_address_street": "3322 SPRING MEADOW LN",
@@ -325653,7 +325646,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -325694,12 +325687,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-10",
       "review_flags": [
@@ -325717,7 +325705,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240873",
-      "scored_lead_id": "scored_b87792abf2ce7cc4",
+      "scored_lead_id": "scored_569b60bda8c24f6e",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -325726,7 +325714,7 @@
       "display_address_zip": null,
       "display_owner": "trustees_deed_upon_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
@@ -325771,10 +325759,6 @@
         {
           "factor": "base_TRUSTEES_DEED_UPON_SALE",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -325794,7 +325778,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240878",
-      "scored_lead_id": "scored_9f5cb5ff513da35b",
+      "scored_lead_id": "scored_980666ddb2c90a4d",
       "primary_parcel_id": null,
       "display_address": "2806 BAYLOR DR, ROWLETT (DALLAS CO), TX",
       "display_address_street": "2806 BAYLOR DR",
@@ -325803,7 +325787,7 @@
       "display_address_zip": null,
       "display_owner": "trustees_deed_upon_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
@@ -325848,10 +325832,6 @@
         {
           "factor": "base_TRUSTEES_DEED_UPON_SALE",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -325871,7 +325851,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240906",
-      "scored_lead_id": "scored_c6e6ca9721a9177e",
+      "scored_lead_id": "scored_b58b4bb2aa45c1d2",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -325880,8 +325860,8 @@
       "display_address_zip": null,
       "display_owner": "DUARTE LESLEY M",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -325925,10 +325905,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -325945,7 +325921,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240912",
-      "scored_lead_id": "scored_ba298c4019cc594d",
+      "scored_lead_id": "scored_60380a3413a147e1",
       "primary_parcel_id": null,
       "display_address": "3130 Stag Rd., Apt. 2302, Dallas, T, TX",
       "display_address_street": "3130 Stag Rd., Apt. 2302, Dallas, T",
@@ -325954,8 +325930,8 @@
       "display_address_zip": null,
       "display_owner": "ERWIN GLORIA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -325999,10 +325975,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -326019,7 +325991,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240922",
-      "scored_lead_id": "scored_faa4d0e3faf69fd3",
+      "scored_lead_id": "scored_3f2694d02dd46a2d",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -326028,7 +326000,7 @@
       "display_address_zip": null,
       "display_owner": "GRANADO FRANCISCO",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -326073,10 +326045,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -326096,7 +326064,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240944",
-      "scored_lead_id": "scored_c13698d4816b7ada",
+      "scored_lead_id": "scored_306651977833d193",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -326105,7 +326073,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -326146,12 +326114,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-10",
       "review_flags": [
@@ -326169,7 +326132,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240953",
-      "scored_lead_id": "scored_cd84c2725480e0e2",
+      "scored_lead_id": "scored_29b652df05ea9e18",
       "primary_parcel_id": null,
       "display_address": "1303 MARVIN GARDENS, LANCASTER, TX",
       "display_address_street": "1303 MARVIN GARDENS",
@@ -326178,7 +326141,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -326221,12 +326184,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-10",
       "review_flags": [
@@ -326244,7 +326202,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600240956",
-      "scored_lead_id": "scored_c13399a13489dc94",
+      "scored_lead_id": "scored_3fa176096b35e5fa",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -326253,7 +326211,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -326294,12 +326252,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-10",
       "review_flags": [
