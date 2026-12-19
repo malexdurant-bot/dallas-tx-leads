@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:15:31Z",
+  "generated_at": "2026-12-19T06:30:34Z",
   "build_label": "PARTIAL_BUILD",
   "mode": "full_rebuild",
   "county": "Dallas",
@@ -33,11 +33,11 @@
     "7": 1
   },
   "score_tier_distribution": {
-    "Archive": 933,
+    "Archive": 973,
     "Hot": 2,
-    "Low": 304,
-    "Strong": 517,
-    "Workable": 3165
+    "Low": 268,
+    "Strong": 516,
+    "Workable": 3162
   },
   "deal_path_distribution": {
     "messy_title": 58,
@@ -2628,7 +2628,7 @@
     },
     {
       "lead_id": "lead_parcel_00000144820000000",
-      "scored_lead_id": "scored_3f4c36693ec9afdf",
+      "scored_lead_id": "scored_c13edc2e5dd3c586",
       "primary_parcel_id": "00000144820000000",
       "display_address": "4606 PARRY AVE, DALLAS, TX",
       "display_address_street": "4606 PARRY AVE",
@@ -2637,7 +2637,7 @@
       "display_address_zip": null,
       "display_owner": "ALONZO-TREJO MARIA DEL REFUGIO",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -2682,10 +2682,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -23851,7 +23847,7 @@
     },
     {
       "lead_id": "lead_parcel_00000274033000000",
-      "scored_lead_id": "scored_897504e6f6b31ea0",
+      "scored_lead_id": "scored_5c04a3db7ed776ec",
       "primary_parcel_id": "00000274033000000",
       "display_address": "618 N MONTCLAIR AVE, DALLAS, TX",
       "display_address_street": "618 N MONTCLAIR AVE",
@@ -23860,7 +23856,7 @@
       "display_address_zip": null,
       "display_owner": "LOCKE JERRI",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -23905,10 +23901,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -36584,7 +36576,7 @@
     },
     {
       "lead_id": "lead_parcel_00000330508000000",
-      "scored_lead_id": "scored_070c865c424c839e",
+      "scored_lead_id": "scored_2e0e9b540444bfe3",
       "primary_parcel_id": "00000330508000000",
       "display_address": "2650 ALDEN AVE, DALLAS, TX",
       "display_address_street": "2650 ALDEN AVE",
@@ -36593,7 +36585,7 @@
       "display_address_zip": null,
       "display_owner": "MANNING RUTH ELLEN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -36638,10 +36630,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -69143,7 +69131,7 @@
     },
     {
       "lead_id": "lead_parcel_00000571603000000",
-      "scored_lead_id": "scored_20c4d23b6d2ee294",
+      "scored_lead_id": "scored_4f78beab2dde1d5a",
       "primary_parcel_id": "00000571603000000",
       "display_address": "8756 ODOM DR, DALLAS, TX",
       "display_address_street": "8756 ODOM DR",
@@ -69152,8 +69140,8 @@
       "display_address_zip": null,
       "display_owner": "GIBSON LATISHA L",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -69197,10 +69185,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -69217,7 +69201,7 @@
     },
     {
       "lead_id": "lead_parcel_00000572089000000",
-      "scored_lead_id": "scored_a24d1da187e23d23",
+      "scored_lead_id": "scored_8e34015b500c4bfe",
       "primary_parcel_id": "00000572089000000",
       "display_address": "443 GLENVIEW ST, DALLAS, TX",
       "display_address_street": "443 GLENVIEW ST",
@@ -69226,8 +69210,8 @@
       "display_address_zip": null,
       "display_owner": "CHAVEZ FELIX",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -69271,10 +69255,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -82294,7 +82274,7 @@
     },
     {
       "lead_id": "lead_parcel_00000656458000000",
-      "scored_lead_id": "scored_c99c30e7a132da1f",
+      "scored_lead_id": "scored_70f127f0a2e87ea3",
       "primary_parcel_id": "00000656458000000",
       "display_address": "3530 KIESTCREST DR, DALLAS, TX",
       "display_address_street": "3530 KIESTCREST DR",
@@ -82303,8 +82283,8 @@
       "display_address_zip": null,
       "display_owner": "LARNEY BRIAN D",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -82348,10 +82328,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -91726,7 +91702,7 @@
     },
     {
       "lead_id": "lead_parcel_00000698188000000",
-      "scored_lead_id": "scored_8f48a27c51e64b8e",
+      "scored_lead_id": "scored_588192e7ecf0e9d4",
       "primary_parcel_id": "00000698188000000",
       "display_address": "2522 LAPSLEY ST, DALLAS, TX",
       "display_address_street": "2522 LAPSLEY ST",
@@ -91735,8 +91711,8 @@
       "display_address_zip": null,
       "display_owner": "CORTINAS VELMA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -91782,10 +91758,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -97395,7 +97367,7 @@
     },
     {
       "lead_id": "lead_parcel_00000753118000000",
-      "scored_lead_id": "scored_bd891eda6b3cd089",
+      "scored_lead_id": "scored_0b61765074cd91c1",
       "primary_parcel_id": "00000753118000000",
       "display_address": "8924 BECKLEYCREST AVE, DALLAS, TX",
       "display_address_street": "8924 BECKLEYCREST AVE",
@@ -97404,8 +97376,8 @@
       "display_address_zip": null,
       "display_owner": "VARGAS OSCAR",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -97451,10 +97423,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -118450,7 +118418,7 @@
     },
     {
       "lead_id": "lead_parcel_0085070K000130000",
-      "scored_lead_id": "scored_bb9466f2886177ea",
+      "scored_lead_id": "scored_babca4111e75ec34",
       "primary_parcel_id": "0085070K000130000",
       "display_address": "9235 CRIMNSON CT, DALLAS, TX",
       "display_address_street": "9235 CRIMNSON CT",
@@ -118459,7 +118427,7 @@
       "display_address_zip": null,
       "display_owner": "SOSA DAVID",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -118504,10 +118472,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -129891,7 +129855,7 @@
     },
     {
       "lead_id": "lead_parcel_16042670110070000",
-      "scored_lead_id": "scored_12fdacb5c6dab518",
+      "scored_lead_id": "scored_3063c72d3ee49ddd",
       "primary_parcel_id": "16042670110070000",
       "display_address": "811 PONDS WAY, CEDAR HILL, TX",
       "display_address_street": "811 PONDS WAY",
@@ -129900,7 +129864,7 @@
       "display_address_zip": null,
       "display_owner": "RUCKER GARY DOUGLAS",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -129945,10 +129909,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -133061,7 +133021,7 @@
     },
     {
       "lead_id": "lead_parcel_200580200C0010000",
-      "scored_lead_id": "scored_64081e180e65e1c8",
+      "scored_lead_id": "scored_794b215f32b18aaf",
       "primary_parcel_id": "200580200C0010000",
       "display_address": "1020 KEATS DR, DESOTO, TX",
       "display_address_street": "1020 KEATS DR",
@@ -133070,8 +133030,8 @@
       "display_address_zip": null,
       "display_owner": "FRANKS EDNA R",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -133115,10 +133075,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -136619,7 +136575,7 @@
     },
     {
       "lead_id": "lead_parcel_22043500260210000",
-      "scored_lead_id": "scored_ec2dad067a0e0cbf",
+      "scored_lead_id": "scored_5e46ee1f7163a006",
       "primary_parcel_id": "22043500260210000",
       "display_address": "614 WREN AVE, DUNCANVILLE, TX",
       "display_address_street": "614 WREN AVE",
@@ -136628,7 +136584,7 @@
       "display_address_zip": null,
       "display_owner": "MACHADO REYNALDO",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -136673,10 +136629,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -146672,7 +146624,7 @@
     },
     {
       "lead_id": "lead_parcel_26509500030010000",
-      "scored_lead_id": "scored_dd090a97440f900d",
+      "scored_lead_id": "scored_bbbba8880dcfd2d2",
       "primary_parcel_id": "26509500030010000",
       "display_address": "912 SYCAMORE DR, GARLAND (DALLAS CO), TX",
       "display_address_street": "912 SYCAMORE DR",
@@ -146681,7 +146633,7 @@
       "display_address_zip": null,
       "display_owner": "CRONQUIST PAUL VERNON",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -146726,10 +146678,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -147187,7 +147135,7 @@
     },
     {
       "lead_id": "lead_parcel_26604500020200000",
-      "scored_lead_id": "scored_6706a0e6172a8eb1",
+      "scored_lead_id": "scored_55e3acd48c6e34e6",
       "primary_parcel_id": "26604500020200000",
       "display_address": "4108 TOWNGATE BLVD, GARLAND (DALLAS CO), TX",
       "display_address_street": "4108 TOWNGATE BLVD",
@@ -147196,7 +147144,7 @@
       "display_address_zip": null,
       "display_owner": "OCONNOR MARY JEAN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 72,
+      "display_score": 67,
       "display_tier": "Strong",
       "display_patterns": [
         "estate",
@@ -147247,10 +147195,6 @@
         {
           "factor": "stack_depth_2",
           "delta": 12
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -148762,7 +148706,7 @@
     },
     {
       "lead_id": "lead_parcel_27000760040080000",
-      "scored_lead_id": "scored_5c4e666048e6af86",
+      "scored_lead_id": "scored_6a076b5edc5150d2",
       "primary_parcel_id": "27000760040080000",
       "display_address": "609 ROARING SPRINGS DR, GLENN HEIGHTS (DALLAS CO), TX",
       "display_address_street": "609 ROARING SPRINGS DR",
@@ -148771,8 +148715,8 @@
       "display_address_zip": null,
       "display_owner": "MEADOW SPRINGS HOMEOWNERS ASSOCIATION INC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -148816,10 +148760,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -148836,7 +148776,7 @@
     },
     {
       "lead_id": "lead_parcel_27000760050220000",
-      "scored_lead_id": "scored_99c92f50e09537cf",
+      "scored_lead_id": "scored_c8f920e2dce07b93",
       "primary_parcel_id": "27000760050220000",
       "display_address": "608 ROARING SPRINGS DR, GLENN HEIGHTS (DALLAS CO), TX",
       "display_address_street": "608 ROARING SPRINGS DR",
@@ -148845,8 +148785,8 @@
       "display_address_zip": null,
       "display_owner": "MEADOW SPRINGS HOMEOWNERS ASSOCIATION INC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -148890,10 +148830,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -161345,7 +161281,7 @@
     },
     {
       "lead_id": "lead_parcel_32258820020020000",
-      "scored_lead_id": "scored_de87bbc3b7c1a429",
+      "scored_lead_id": "scored_b2900532d1bdacc9",
       "primary_parcel_id": "32258820020020000",
       "display_address": "900 LAKE CAROLYN PKWY, IRVING, TX",
       "display_address_street": "900 LAKE CAROLYN PKWY",
@@ -161354,8 +161290,8 @@
       "display_address_zip": null,
       "display_owner": "ATLAS COMMUNICATIONS SOLUTIONS LLC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -161402,10 +161338,6 @@
         {
           "factor": "base_MECHANICS_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -164671,7 +164603,7 @@
     },
     {
       "lead_id": "lead_parcel_32454500050010000",
-      "scored_lead_id": "scored_3192be53d3789e2d",
+      "scored_lead_id": "scored_9d7065a97df833be",
       "primary_parcel_id": "32454500050010000",
       "display_address": "3326 RIDGEMONT ST, IRVING, TX",
       "display_address_street": "3326 RIDGEMONT ST",
@@ -164680,8 +164612,8 @@
       "display_address_zip": null,
       "display_owner": "KINCER BRITTNEY JOANNA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -164725,10 +164657,6 @@
         {
           "factor": "base_MECHANICS_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -184046,7 +183974,7 @@
     },
     {
       "lead_id": "lead_parcel_42211750230030000",
-      "scored_lead_id": "scored_793e1573a6e9af37",
+      "scored_lead_id": "scored_7e7292ddc2e1c309",
       "primary_parcel_id": "42211750230030000",
       "display_address": "649 HARVEST GLEN DR, RICHARDSON, TX",
       "display_address_street": "649 HARVEST GLEN DR",
@@ -184055,7 +183983,7 @@
       "display_address_zip": null,
       "display_owner": "YANG CHOW MU",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -184100,10 +184028,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -184878,7 +184802,7 @@
     },
     {
       "lead_id": "lead_parcel_440008800G0060000",
-      "scored_lead_id": "scored_078365edfa1564e7",
+      "scored_lead_id": "scored_793f93cabe0b5929",
       "primary_parcel_id": "440008800G0060000",
       "display_address": "7905 GLENSIDE DR, ROWLETT (DALLAS CO), TX",
       "display_address_street": "7905 GLENSIDE DR",
@@ -184887,8 +184811,8 @@
       "display_address_zip": null,
       "display_owner": "CASTLE HILL ESTATES OWNERS ASSOCIATION",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -184932,10 +184856,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -185239,7 +185159,7 @@
     },
     {
       "lead_id": "lead_parcel_44001920010110000",
-      "scored_lead_id": "scored_9dea0e79367fdef2",
+      "scored_lead_id": "scored_688e43894e1f85aa",
       "primary_parcel_id": "44001920010110000",
       "display_address": "3005 SUNRISE DR, ROWLETT (DALLAS CO), TX",
       "display_address_street": "3005 SUNRISE DR",
@@ -185248,7 +185168,7 @@
       "display_address_zip": null,
       "display_owner": "PEET LORETTA JANE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -185293,10 +185213,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -187737,7 +187653,7 @@
     },
     {
       "lead_id": "lead_parcel_483421700H0020000",
-      "scored_lead_id": "scored_b52abad18e7d6578",
+      "scored_lead_id": "scored_6c4b83aa7b77c584",
       "primary_parcel_id": "483421700H0020000",
       "display_address": "4209 MARTHA AVE, SACHSE, TX",
       "display_address_street": "4209 MARTHA AVE",
@@ -187746,8 +187662,8 @@
       "display_address_zip": null,
       "display_owner": "NGUYEN PAUL",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -187791,10 +187707,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -337403,7 +337315,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245102",
-      "scored_lead_id": "scored_a4b60d1906c435d2",
+      "scored_lead_id": "scored_c53d61df6d924f8c",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -337412,8 +337324,8 @@
       "display_address_zip": null,
       "display_owner": "JOHNSON GLENN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -337457,10 +337369,6 @@
         {
           "factor": "base_MECHANICS_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -337477,7 +337385,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245152",
-      "scored_lead_id": "scored_e3a3e2301c670fd1",
+      "scored_lead_id": "scored_591bd4de1d202fab",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -337486,7 +337394,7 @@
       "display_address_zip": null,
       "display_owner": "probate against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -337531,10 +337439,6 @@
         {
           "factor": "base_LETTERS_TESTAMENTARY",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -337554,7 +337458,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245177",
-      "scored_lead_id": "scored_e3f7277a5fee549d",
+      "scored_lead_id": "scored_34b2adc0ba865c2c",
       "primary_parcel_id": null,
       "display_address": "612 Excalibur Drive, McKinney, Texas, TX",
       "display_address_street": "612 Excalibur Drive, McKinney, Texas",
@@ -337563,7 +337467,7 @@
       "display_address_zip": null,
       "display_owner": "WOLF PEGGY",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -337608,10 +337512,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -337631,7 +337531,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245193",
-      "scored_lead_id": "scored_aa19522af3536616",
+      "scored_lead_id": "scored_52f8558971e31d5c",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -337640,7 +337540,7 @@
       "display_address_zip": null,
       "display_owner": "trustees_deed_upon_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
@@ -337685,10 +337585,6 @@
         {
           "factor": "base_TRUSTEES_DEED_UPON_SALE",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -337708,7 +337604,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245213",
-      "scored_lead_id": "scored_9ede74fb5ca5c4d3",
+      "scored_lead_id": "scored_39cfa18b6f475776",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -337717,8 +337613,8 @@
       "display_address_zip": null,
       "display_owner": "COLLEGE PARK HOMEOWNERS ASSOCIATION INC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -337762,10 +337658,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -337782,7 +337674,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245262",
-      "scored_lead_id": "scored_a0d971bf6bc8897c",
+      "scored_lead_id": "scored_3667301fd75f0786",
       "primary_parcel_id": null,
       "display_address": "1811 Highland St SS #xxx-xx-x762, TX",
       "display_address_street": "1811 Highland St SS #xxx-xx-x762",
@@ -337791,8 +337683,8 @@
       "display_address_zip": null,
       "display_owner": "RAMOS ROGELIO SALAZAR",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -337836,10 +337728,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -337856,7 +337744,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245264",
-      "scored_lead_id": "scored_a219724170d331d3",
+      "scored_lead_id": "scored_1c552a98633e4260",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -337865,7 +337753,7 @@
       "display_address_zip": null,
       "display_owner": "appointment_of_substitute_trustee against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "foreclosure"
@@ -337906,12 +337794,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -337929,7 +337812,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245277",
-      "scored_lead_id": "scored_03238db250c98489",
+      "scored_lead_id": "scored_fb970ebab0ca7722",
       "primary_parcel_id": null,
       "display_address": "8200 Southwestern Blvd # 160 Dallas TX 75206, TX",
       "display_address_street": "8200 Southwestern Blvd # 160 Dallas TX 75206",
@@ -337938,8 +337821,8 @@
       "display_address_zip": null,
       "display_owner": "RICHARDS ZACH",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -337983,10 +337866,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338003,7 +337882,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245279",
-      "scored_lead_id": "scored_aeedaf6258b85322",
+      "scored_lead_id": "scored_35d750ae23f636e8",
       "primary_parcel_id": null,
       "display_address": "2660 S Rainbow Blvd #C103 Las Vegas NV 89146, TX",
       "display_address_street": "2660 S Rainbow Blvd #C103 Las Vegas NV 89146",
@@ -338012,8 +337891,8 @@
       "display_address_zip": null,
       "display_owner": "LEANA ESAU",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338057,10 +337936,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338077,7 +337952,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245280",
-      "scored_lead_id": "scored_8c75107eede735c6",
+      "scored_lead_id": "scored_030b2ac826acffe5",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -338086,8 +337961,8 @@
       "display_address_zip": null,
       "display_owner": "LANDIN LORI",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338131,10 +338006,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338151,7 +338022,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245281",
-      "scored_lead_id": "scored_d65d06dd52f84723",
+      "scored_lead_id": "scored_930c1baea09f6a79",
       "primary_parcel_id": null,
       "display_address": "2894 Glennster St Abilene TX 79606, TX",
       "display_address_street": "2894 Glennster St Abilene TX 79606",
@@ -338160,8 +338031,8 @@
       "display_address_zip": null,
       "display_owner": "OSTOS JOSE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338205,10 +338076,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338225,7 +338092,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245282",
-      "scored_lead_id": "scored_e188da1a8398c2c7",
+      "scored_lead_id": "scored_afe9174adc7c4801",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -338234,8 +338101,8 @@
       "display_address_zip": null,
       "display_owner": "WATSON SHRICA SHANTA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338279,10 +338146,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338299,7 +338162,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245284",
-      "scored_lead_id": "scored_a8b81f3e812682b9",
+      "scored_lead_id": "scored_c07fb85c9f93c0dc",
       "primary_parcel_id": null,
       "display_address": "3201 W Highway 22 Corsicana TX 75110, TX",
       "display_address_street": "3201 W Highway 22 Corsicana TX 75110",
@@ -338308,8 +338171,8 @@
       "display_address_zip": null,
       "display_owner": "GARCIA JANET",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338353,10 +338216,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338373,7 +338232,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245285",
-      "scored_lead_id": "scored_c5a937683d407c3d",
+      "scored_lead_id": "scored_11893f48cc3701b2",
       "primary_parcel_id": null,
       "display_address": "10832 STONE CANYON RD APT 240 DALLA, TX",
       "display_address_street": "10832 STONE CANYON RD APT 240 DALLA",
@@ -338382,8 +338241,8 @@
       "display_address_zip": null,
       "display_owner": "SIMMONS KASHONDA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338427,10 +338286,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338447,7 +338302,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245286",
-      "scored_lead_id": "scored_45f23518d6b4b897",
+      "scored_lead_id": "scored_72da3a0e470872e2",
       "primary_parcel_id": null,
       "display_address": "10004 Wurzbach Rd #402 San Antonio, TX 78230, TX",
       "display_address_street": "10004 Wurzbach Rd #402 San Antonio, TX 78230",
@@ -338456,8 +338311,8 @@
       "display_address_zip": null,
       "display_owner": "NINO ELPIDIA TERESA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338501,10 +338356,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338521,7 +338372,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245287",
-      "scored_lead_id": "scored_028a68097d21a01a",
+      "scored_lead_id": "scored_85103a1b6b81bae9",
       "primary_parcel_id": null,
       "display_address": "10004 Wurzbach Rd #402 San Antonio, TX 78230, TX",
       "display_address_street": "10004 Wurzbach Rd #402 San Antonio, TX 78230",
@@ -338530,8 +338381,8 @@
       "display_address_zip": null,
       "display_owner": "CONTRERAS JONATHAN RAYMUNDO",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338575,10 +338426,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338595,7 +338442,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245288",
-      "scored_lead_id": "scored_0753cd52e0b6c4b8",
+      "scored_lead_id": "scored_ed4f77edb6fa647d",
       "primary_parcel_id": null,
       "display_address": "10004 Wurzbach Rd #402 San Antonio, TX 78230, TX",
       "display_address_street": "10004 Wurzbach Rd #402 San Antonio, TX 78230",
@@ -338604,8 +338451,8 @@
       "display_address_zip": null,
       "display_owner": "PADILLA GRACIELA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338649,10 +338496,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338669,7 +338512,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245289",
-      "scored_lead_id": "scored_6c612b83e0b30e3f",
+      "scored_lead_id": "scored_1e2a67ae47b21705",
       "primary_parcel_id": null,
       "display_address": "10004 Wurzbach Rd #402 San Antonio, TX 78230, TX",
       "display_address_street": "10004 Wurzbach Rd #402 San Antonio, TX 78230",
@@ -338678,8 +338521,8 @@
       "display_address_zip": null,
       "display_owner": "PEDRAZA GUADELIA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338723,10 +338566,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338743,7 +338582,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245291",
-      "scored_lead_id": "scored_91c7193733515e05",
+      "scored_lead_id": "scored_d4841a1e3ec27bf1",
       "primary_parcel_id": null,
       "display_address": "10004 Wurzbach Rd #402 San Antonio, TX 78230, TX",
       "display_address_street": "10004 Wurzbach Rd #402 San Antonio, TX 78230",
@@ -338752,8 +338591,8 @@
       "display_address_zip": null,
       "display_owner": "ISASI ALEX FABIAN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338797,10 +338636,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338817,7 +338652,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245295",
-      "scored_lead_id": "scored_d50e86f819155474",
+      "scored_lead_id": "scored_89be5bd949c298b8",
       "primary_parcel_id": null,
       "display_address": "10004 Wurzbach Rd #402 San Antonio, TX 78230, TX",
       "display_address_street": "10004 Wurzbach Rd #402 San Antonio, TX 78230",
@@ -338826,8 +338661,8 @@
       "display_address_zip": null,
       "display_owner": "JOHNSON SAMUEL RAYMOND",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338871,10 +338706,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338891,7 +338722,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245296",
-      "scored_lead_id": "scored_346e64936e5dc058",
+      "scored_lead_id": "scored_3be688f3bff22a1e",
       "primary_parcel_id": null,
       "display_address": "10004 Wurzbach Rd #402 San Antonio, TX 78230, TX",
       "display_address_street": "10004 Wurzbach Rd #402 San Antonio, TX 78230",
@@ -338900,8 +338731,8 @@
       "display_address_zip": null,
       "display_owner": "LORENZANA ANGEL",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -338945,10 +338776,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -338965,7 +338792,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245322",
-      "scored_lead_id": "scored_37c8e32ad8f13b52",
+      "scored_lead_id": "scored_791949c9b67d100a",
       "primary_parcel_id": null,
       "display_address": "4633 CHAHA RD APT 343 GARLAND TX 7504, TX",
       "display_address_street": "4633 CHAHA RD APT 343 GARLAND TX 7504",
@@ -338974,8 +338801,8 @@
       "display_address_zip": null,
       "display_owner": "HEINEN SUSAN S",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -339019,10 +338846,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -339039,7 +338862,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245373",
-      "scored_lead_id": "scored_83834cc5578fcf5a",
+      "scored_lead_id": "scored_ac837fa10fdce755",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -339048,8 +338871,8 @@
       "display_address_zip": null,
       "display_owner": "CAR CAPITAL CORP DBA",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -339093,10 +338916,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -339113,7 +338932,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245395",
-      "scored_lead_id": "scored_85d8c19523afd594",
+      "scored_lead_id": "scored_81543764b0fb1c53",
       "primary_parcel_id": null,
       "display_address": "1741 Saint Andrews Dr, Red Oak, Ellis County, Tg, TX",
       "display_address_street": "1741 Saint Andrews Dr, Red Oak, Ellis County, Tg",
@@ -339122,7 +338941,7 @@
       "display_address_zip": null,
       "display_owner": "MCGUYER KANDIE ELAINE BREDESON",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -339167,10 +338986,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -339190,7 +339005,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245407",
-      "scored_lead_id": "scored_d5495bdcb70d473b",
+      "scored_lead_id": "scored_90fbfb070e41b71a",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -339199,7 +339014,7 @@
       "display_address_zip": null,
       "display_owner": "appointment_of_substitute_trustee against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "foreclosure"
@@ -339240,12 +339055,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -339263,7 +339073,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245418",
-      "scored_lead_id": "scored_a1d1214a0ae5b4eb",
+      "scored_lead_id": "scored_787f5b12a0623031",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -339272,7 +339082,7 @@
       "display_address_zip": null,
       "display_owner": "appointment_of_substitute_trustee against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "foreclosure"
@@ -339313,12 +339123,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -339336,7 +339141,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245428",
-      "scored_lead_id": "scored_20946a976589a70d",
+      "scored_lead_id": "scored_57de6e3eba4e816e",
       "primary_parcel_id": null,
       "display_address": "850 NORTHLAKE DR UNIT 315, TX",
       "display_address_street": "850 NORTHLAKE DR UNIT 315",
@@ -339345,8 +339150,8 @@
       "display_address_zip": null,
       "display_owner": "TECHNOLOGY & YOU INC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -339390,10 +339195,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -339410,7 +339211,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245464",
-      "scored_lead_id": "scored_df11f303750fc614",
+      "scored_lead_id": "scored_f9e00f412e5e136e",
       "primary_parcel_id": null,
       "display_address": "4647 Country Creek Drive, TX",
       "display_address_street": "4647 Country Creek Drive",
@@ -339419,8 +339220,8 @@
       "display_address_zip": null,
       "display_owner": "COUNTRY CREEK CONDOMINIUM ASSOCIATION",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -339464,10 +339265,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -339484,7 +339281,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245474",
-      "scored_lead_id": "scored_c577dc7bb1fb7afa",
+      "scored_lead_id": "scored_2fc71e4b3cb90056",
       "primary_parcel_id": null,
       "display_address": "2904 WOODCROFT CIR, CARROLLTON (DALLAS CO), TX",
       "display_address_street": "2904 WOODCROFT CIR",
@@ -339493,7 +339290,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -339534,12 +339331,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -339557,7 +339349,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245476",
-      "scored_lead_id": "scored_7f05ab527940bb29",
+      "scored_lead_id": "scored_c589dfcd341b5cc2",
       "primary_parcel_id": null,
       "display_address": "201 BELTWOODS DR, DESOTO, TX",
       "display_address_street": "201 BELTWOODS DR",
@@ -339566,7 +339358,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -339609,12 +339401,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -339632,7 +339419,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245477",
-      "scored_lead_id": "scored_7949c759d57ee6e5",
+      "scored_lead_id": "scored_3805b349fade50d0",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -339641,7 +339428,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -339682,12 +339469,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -339705,7 +339487,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245479",
-      "scored_lead_id": "scored_91c576cc4222fe4d",
+      "scored_lead_id": "scored_5c9872330160b0fb",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -339714,7 +339496,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -339755,12 +339537,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -339778,7 +339555,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245499",
-      "scored_lead_id": "scored_ab0e3fcde76cb52a",
+      "scored_lead_id": "scored_6f6ab1910e5247ef",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -339787,7 +339564,7 @@
       "display_address_zip": null,
       "display_owner": "WILLIAM EARL ATTERBERRY III, A SINGLE MAN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "foreclosure"
@@ -339828,12 +339605,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [],
@@ -339848,7 +339620,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245511",
-      "scored_lead_id": "scored_6ddaf1e2ec63e994",
+      "scored_lead_id": "scored_2a1c459749d0bc52",
       "primary_parcel_id": null,
       "display_address": "1320 Greenway Drive Sui ing, TX 75038 OR Tejas, TX",
       "display_address_street": "1320 Greenway Drive Sui ing, TX 75038 OR Tejas",
@@ -339857,7 +339629,7 @@
       "display_address_zip": null,
       "display_owner": "ANGELICA ORELLANA, A SINGLE WOMAN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "foreclosure"
@@ -339898,12 +339670,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [],
@@ -339918,7 +339685,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245573",
-      "scored_lead_id": "scored_03942a5f830834dd",
+      "scored_lead_id": "scored_14d31d6782dc16ed",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -339927,8 +339694,8 @@
       "display_address_zip": null,
       "display_owner": "REYES MARTIN VICTORINO",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -339972,10 +339739,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -339992,7 +339755,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245593",
-      "scored_lead_id": "scored_12ae5f86a4480eca",
+      "scored_lead_id": "scored_cabd38dc476e15d7",
       "primary_parcel_id": null,
       "display_address": "1424 SUSAN DRIVE, TX",
       "display_address_street": "1424 SUSAN DRIVE",
@@ -340001,8 +339764,8 @@
       "display_address_zip": null,
       "display_owner": "WIGFALL RICHARD BERNARD",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -340046,10 +339809,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340066,7 +339825,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245607",
-      "scored_lead_id": "scored_5a2e7eea59b002d1",
+      "scored_lead_id": "scored_2c0b6a8b0a9b4583",
       "primary_parcel_id": null,
       "display_address": "201 Briarwick LN, TX",
       "display_address_street": "201 Briarwick LN",
@@ -340075,7 +339834,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340120,10 +339879,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340143,7 +339898,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245608",
-      "scored_lead_id": "scored_9249e1578f8dfc81",
+      "scored_lead_id": "scored_1ee9d204446162d0",
       "primary_parcel_id": null,
       "display_address": "418 NOTTINGHAM DR, IRVING, TX",
       "display_address_street": "418 NOTTINGHAM DR",
@@ -340152,7 +339907,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340197,10 +339952,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340220,7 +339971,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245609",
-      "scored_lead_id": "scored_8ffa689e15a83a90",
+      "scored_lead_id": "scored_c836a6a9b4c709fe",
       "primary_parcel_id": null,
       "display_address": "5330 Blonde ST APT 304, TX",
       "display_address_street": "5330 Blonde ST APT 304",
@@ -340229,7 +339980,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340274,10 +340025,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340297,7 +340044,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245610",
-      "scored_lead_id": "scored_14557c33e223b8ac",
+      "scored_lead_id": "scored_6211ac69f5a9c894",
       "primary_parcel_id": null,
       "display_address": "900 LARUE DR, CEDAR HILL, TX",
       "display_address_street": "900 LARUE DR",
@@ -340306,7 +340053,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340353,10 +340100,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340376,7 +340119,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245612",
-      "scored_lead_id": "scored_0d1b5f24edf589b0",
+      "scored_lead_id": "scored_3ac208133711de60",
       "primary_parcel_id": null,
       "display_address": "2456 Fort Worth Ave APT 7108, TX",
       "display_address_street": "2456 Fort Worth Ave APT 7108",
@@ -340385,7 +340128,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340430,10 +340173,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340453,7 +340192,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245613",
-      "scored_lead_id": "scored_95621718552c6a2b",
+      "scored_lead_id": "scored_74d727fe3ace9f9a",
       "primary_parcel_id": null,
       "display_address": "1711 NAVARO ST, DALLAS, TX",
       "display_address_street": "1711 NAVARO ST",
@@ -340462,7 +340201,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340507,10 +340246,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340530,7 +340265,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245614",
-      "scored_lead_id": "scored_3b371c620d1c69d8",
+      "scored_lead_id": "scored_979ca3a20fb0fc6f",
       "primary_parcel_id": null,
       "display_address": "3640 SWALLOW DR, MESQUITE (DALLAS CO), TX",
       "display_address_street": "3640 SWALLOW DR",
@@ -340539,7 +340274,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340584,10 +340319,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340607,7 +340338,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245615",
-      "scored_lead_id": "scored_57cd7f609d48354d",
+      "scored_lead_id": "scored_8497db3943cd3309",
       "primary_parcel_id": null,
       "display_address": "1424 GARDENSIDE DR, DALLAS, TX",
       "display_address_street": "1424 GARDENSIDE DR",
@@ -340616,7 +340347,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340661,10 +340392,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340684,7 +340411,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245616",
-      "scored_lead_id": "scored_490dc8f917e423db",
+      "scored_lead_id": "scored_965a9b6c0e0efde2",
       "primary_parcel_id": null,
       "display_address": "8917 LA PRADA DR, DALLAS, TX",
       "display_address_street": "8917 LA PRADA DR",
@@ -340693,7 +340420,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340738,10 +340465,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340761,7 +340484,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245617",
-      "scored_lead_id": "scored_2e912ba291c4f18b",
+      "scored_lead_id": "scored_f03b26861633a0e2",
       "primary_parcel_id": null,
       "display_address": "900 Country RD APT 21, TX",
       "display_address_street": "900 Country RD APT 21",
@@ -340770,7 +340493,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340815,10 +340538,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340838,7 +340557,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245618",
-      "scored_lead_id": "scored_e71574e37e2232ef",
+      "scored_lead_id": "scored_b29787555336a53e",
       "primary_parcel_id": null,
       "display_address": "500 E Rogers St Apt B, TX",
       "display_address_street": "500 E Rogers St Apt B",
@@ -340847,7 +340566,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340892,10 +340611,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340915,7 +340630,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245619",
-      "scored_lead_id": "scored_78b91c2782e7b89a",
+      "scored_lead_id": "scored_f0e883fd58ad21d4",
       "primary_parcel_id": null,
       "display_address": "1810 Teasley Lane APT 408, TX",
       "display_address_street": "1810 Teasley Lane APT 408",
@@ -340924,7 +340639,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -340969,10 +340684,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -340992,7 +340703,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245620",
-      "scored_lead_id": "scored_4cd814ca47d7c0e1",
+      "scored_lead_id": "scored_30d923a86a756042",
       "primary_parcel_id": null,
       "display_address": "4112 Gonzales DR, TX",
       "display_address_street": "4112 Gonzales DR",
@@ -341001,7 +340712,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341046,10 +340757,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341069,7 +340776,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245621",
-      "scored_lead_id": "scored_dae167d1a920fc0c",
+      "scored_lead_id": "scored_3dd0b552f928da7e",
       "primary_parcel_id": null,
       "display_address": "2549 W KIEST BLVD, DALLAS, TX",
       "display_address_street": "2549 W KIEST BLVD",
@@ -341078,7 +340785,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341123,10 +340830,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341146,7 +340849,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245622",
-      "scored_lead_id": "scored_24dd272a5ea7ab7d",
+      "scored_lead_id": "scored_b0893e3c7d92bc10",
       "primary_parcel_id": null,
       "display_address": "3704 Pronghorn Ln, TX",
       "display_address_street": "3704 Pronghorn Ln",
@@ -341155,7 +340858,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341200,10 +340903,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341223,7 +340922,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245623",
-      "scored_lead_id": "scored_d6fe75836fcae6ce",
+      "scored_lead_id": "scored_73019c1957c11a52",
       "primary_parcel_id": null,
       "display_address": "632 Union Bower Rd, TX",
       "display_address_street": "632 Union Bower Rd",
@@ -341232,7 +340931,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341277,10 +340976,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341300,7 +340995,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245625",
-      "scored_lead_id": "scored_123b75129ff7cfc2",
+      "scored_lead_id": "scored_6c408b8be0340b7c",
       "primary_parcel_id": null,
       "display_address": "418 NOTTINGHAM DR, IRVING, TX",
       "display_address_street": "418 NOTTINGHAM DR",
@@ -341309,7 +341004,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341354,10 +341049,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341377,7 +341068,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245626",
-      "scored_lead_id": "scored_6e376de1c1df0245",
+      "scored_lead_id": "scored_dfce77e157afbc16",
       "primary_parcel_id": null,
       "display_address": "5095 S Grangeway St, TX",
       "display_address_street": "5095 S Grangeway St",
@@ -341386,7 +341077,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341431,10 +341122,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341454,7 +341141,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245627",
-      "scored_lead_id": "scored_2aeb46c74d51a8b2",
+      "scored_lead_id": "scored_2e49310f8f8cf94c",
       "primary_parcel_id": null,
       "display_address": "1716 Salvatore Ln, TX",
       "display_address_street": "1716 Salvatore Ln",
@@ -341463,7 +341150,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341508,10 +341195,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341531,7 +341214,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245628",
-      "scored_lead_id": "scored_e016e55a91ac1691",
+      "scored_lead_id": "scored_e63ba82067d07c06",
       "primary_parcel_id": null,
       "display_address": "1406 Oakly Ave, TX",
       "display_address_street": "1406 Oakly Ave",
@@ -341540,7 +341223,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341585,10 +341268,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341608,7 +341287,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245629",
-      "scored_lead_id": "scored_db6ddc3e2351657a",
+      "scored_lead_id": "scored_32edf3a210985991",
       "primary_parcel_id": null,
       "display_address": "6255 Northwest Hwy #819, TX",
       "display_address_street": "6255 Northwest Hwy #819",
@@ -341617,7 +341296,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341662,10 +341341,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341685,7 +341360,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245630",
-      "scored_lead_id": "scored_e12622ae8217b2bd",
+      "scored_lead_id": "scored_85a9c04d38a62083",
       "primary_parcel_id": null,
       "display_address": "5200 Harry Hines Blvd, TX",
       "display_address_street": "5200 Harry Hines Blvd",
@@ -341694,7 +341369,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341739,10 +341414,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341762,7 +341433,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245631",
-      "scored_lead_id": "scored_8f8a06ab71df923f",
+      "scored_lead_id": "scored_494cfcacdb7cf04f",
       "primary_parcel_id": null,
       "display_address": "4110 BABCOCK DR, DALLAS, TX",
       "display_address_street": "4110 BABCOCK DR",
@@ -341771,7 +341442,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341816,10 +341487,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341839,7 +341506,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245632",
-      "scored_lead_id": "scored_cb42c0093743d3c2",
+      "scored_lead_id": "scored_eb525a2fc0757944",
       "primary_parcel_id": null,
       "display_address": "5323 Harry Hines Boulevard, TX",
       "display_address_street": "5323 Harry Hines Boulevard",
@@ -341848,7 +341515,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341893,10 +341560,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341916,7 +341579,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245633",
-      "scored_lead_id": "scored_b416aeb11c72473b",
+      "scored_lead_id": "scored_f4c531b5cd75bbd2",
       "primary_parcel_id": null,
       "display_address": "11620 Audelia Rd Apt 422, TX",
       "display_address_street": "11620 Audelia Rd Apt 422",
@@ -341925,7 +341588,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -341970,10 +341633,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -341993,7 +341652,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245634",
-      "scored_lead_id": "scored_1cc4ff388b5d7439",
+      "scored_lead_id": "scored_944ba1c1999c8392",
       "primary_parcel_id": null,
       "display_address": "6201 Harry Hines Blvd, TX",
       "display_address_street": "6201 Harry Hines Blvd",
@@ -342002,7 +341661,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342047,10 +341706,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342070,7 +341725,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245635",
-      "scored_lead_id": "scored_6f90fd4c61402487",
+      "scored_lead_id": "scored_f0c403c6cae5dcec",
       "primary_parcel_id": null,
       "display_address": "122 Timarron Dr, TX",
       "display_address_street": "122 Timarron Dr",
@@ -342079,7 +341734,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342124,10 +341779,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342147,7 +341798,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245636",
-      "scored_lead_id": "scored_852739be6913fdd5",
+      "scored_lead_id": "scored_0733492f6823b2d1",
       "primary_parcel_id": null,
       "display_address": "1009 MISTY MEADOW DR, GRAND PRAIRIE (DALLAS CO), TX",
       "display_address_street": "1009 MISTY MEADOW DR",
@@ -342156,7 +341807,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342201,10 +341852,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342224,7 +341871,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245637",
-      "scored_lead_id": "scored_cd28a7d2f301c313",
+      "scored_lead_id": "scored_2f2ee591c5d7b001",
       "primary_parcel_id": null,
       "display_address": "4791 W Ledbetter Dr. Apt 207, TX",
       "display_address_street": "4791 W Ledbetter Dr. Apt 207",
@@ -342233,7 +341880,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342278,10 +341925,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342301,7 +341944,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245638",
-      "scored_lead_id": "scored_78ea2429d064c13a",
+      "scored_lead_id": "scored_c0ec4eb93efd5e6f",
       "primary_parcel_id": null,
       "display_address": "3211 TOPEKA AVE, DALLAS, TX",
       "display_address_street": "3211 TOPEKA AVE",
@@ -342310,7 +341953,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342355,10 +341998,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342378,7 +342017,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245639",
-      "scored_lead_id": "scored_29e512543013a128",
+      "scored_lead_id": "scored_7a627c7732682108",
       "primary_parcel_id": null,
       "display_address": "3060 KINKAID DR, DALLAS, TX",
       "display_address_street": "3060 KINKAID DR",
@@ -342387,7 +342026,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342434,10 +342073,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342457,7 +342092,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245640",
-      "scored_lead_id": "scored_bf22ebaaaa050038",
+      "scored_lead_id": "scored_584032bdafc2be58",
       "primary_parcel_id": null,
       "display_address": "3603 Brewster Ln, TX",
       "display_address_street": "3603 Brewster Ln",
@@ -342466,7 +342101,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342511,10 +342146,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342534,7 +342165,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245641",
-      "scored_lead_id": "scored_af8faf91fffc07e0",
+      "scored_lead_id": "scored_69710b0134bee0d3",
       "primary_parcel_id": null,
       "display_address": "7629 Ferguson Rd Apt 1016, TX",
       "display_address_street": "7629 Ferguson Rd Apt 1016",
@@ -342543,7 +342174,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342588,10 +342219,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342611,7 +342238,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245642",
-      "scored_lead_id": "scored_164c35677ab8985b",
+      "scored_lead_id": "scored_8be0c9750d42104d",
       "primary_parcel_id": null,
       "display_address": "12615 RIDGESIDE DR, BALCH SPRINGS, TX",
       "display_address_street": "12615 RIDGESIDE DR",
@@ -342620,7 +342247,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342667,10 +342294,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342690,7 +342313,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245643",
-      "scored_lead_id": "scored_aa00436ee2e62ce1",
+      "scored_lead_id": "scored_117855821f7ac26b",
       "primary_parcel_id": null,
       "display_address": "3803 Houston Lake Dr, TX",
       "display_address_street": "3803 Houston Lake Dr",
@@ -342699,7 +342322,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342744,10 +342367,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342767,7 +342386,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245644",
-      "scored_lead_id": "scored_1f8873773d7e39e2",
+      "scored_lead_id": "scored_6719f3e57e950d64",
       "primary_parcel_id": null,
       "display_address": "2906 CARRIZO LN, DALLAS, TX",
       "display_address_street": "2906 CARRIZO LN",
@@ -342776,7 +342395,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342821,10 +342440,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342844,7 +342459,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245645",
-      "scored_lead_id": "scored_d6328195b377c4e8",
+      "scored_lead_id": "scored_a521e7f53d47d50c",
       "primary_parcel_id": null,
       "display_address": "837 EVERGREEN HILLS RD, DALLAS, TX",
       "display_address_street": "837 EVERGREEN HILLS RD",
@@ -342853,7 +342468,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342898,10 +342513,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342921,7 +342532,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245646",
-      "scored_lead_id": "scored_1cfcfb1027613234",
+      "scored_lead_id": "scored_7027319036b5ec27",
       "primary_parcel_id": null,
       "display_address": "3435 TORONTO ST, DALLAS, TX",
       "display_address_street": "3435 TORONTO ST",
@@ -342930,7 +342541,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -342975,10 +342586,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -342998,7 +342605,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245647",
-      "scored_lead_id": "scored_b004d2e299b347ca",
+      "scored_lead_id": "scored_0881290819f5fc1c",
       "primary_parcel_id": null,
       "display_address": "1873 W Mockingbird Ln. Apt 3304, TX",
       "display_address_street": "1873 W Mockingbird Ln. Apt 3304",
@@ -343007,7 +342614,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -343052,10 +342659,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -343075,7 +342678,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245648",
-      "scored_lead_id": "scored_4b47875d620fb559",
+      "scored_lead_id": "scored_27b139efc064153e",
       "primary_parcel_id": null,
       "display_address": "12117 Biloxi Dr, TX",
       "display_address_street": "12117 Biloxi Dr",
@@ -343084,7 +342687,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -343129,10 +342732,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -343152,7 +342751,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245649",
-      "scored_lead_id": "scored_b22897831f0356cc",
+      "scored_lead_id": "scored_ee6c5fc488ec6dc5",
       "primary_parcel_id": null,
       "display_address": "1632 RED CLOUD DR, DALLAS, TX",
       "display_address_street": "1632 RED CLOUD DR",
@@ -343161,7 +342760,7 @@
       "display_address_zip": null,
       "display_owner": "hospital_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 30,
+      "display_score": 25,
       "display_tier": "Archive",
       "display_patterns": [
         "lien"
@@ -343208,10 +342807,6 @@
         {
           "factor": "base_HOSPITAL_LIEN",
           "delta": 25
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -343231,7 +342826,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245657",
-      "scored_lead_id": "scored_63ce7f32589a21fc",
+      "scored_lead_id": "scored_dd71d3b7691a2285",
       "primary_parcel_id": null,
       "display_address": "7118 Granada Pl rN, TX",
       "display_address_street": "7118 Granada Pl rN",
@@ -343240,8 +342835,8 @@
       "display_address_zip": null,
       "display_owner": "C & B ELECTRIC & SECURITY",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -343285,10 +342880,6 @@
         {
           "factor": "base_MECHANICS_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -343305,7 +342896,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245683",
-      "scored_lead_id": "scored_bdd516420af20529",
+      "scored_lead_id": "scored_80daaf354cd38258",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -343314,7 +342905,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -343355,12 +342946,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -343378,7 +342964,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245688",
-      "scored_lead_id": "scored_8f9d80e452e38d60",
+      "scored_lead_id": "scored_132c97f1756098ce",
       "primary_parcel_id": null,
       "display_address": "111 E. 17th Street, TX",
       "display_address_street": "111 E. 17th Street",
@@ -343387,8 +342973,8 @@
       "display_address_zip": null,
       "display_owner": "state_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 50,
-      "display_tier": "Workable",
+      "display_score": 45,
+      "display_tier": "Low",
       "display_patterns": [
         "tax"
       ],
@@ -343432,10 +343018,6 @@
         {
           "factor": "base_STATE_TAX_LIEN",
           "delta": 45
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -343455,7 +343037,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245689",
-      "scored_lead_id": "scored_a968ccc18439034f",
+      "scored_lead_id": "scored_9ea0d60b091b38fe",
       "primary_parcel_id": null,
       "display_address": "111 E. 17th Street, TX",
       "display_address_street": "111 E. 17th Street",
@@ -343464,8 +343046,8 @@
       "display_address_zip": null,
       "display_owner": "state_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 50,
-      "display_tier": "Workable",
+      "display_score": 45,
+      "display_tier": "Low",
       "display_patterns": [
         "tax"
       ],
@@ -343509,10 +343091,6 @@
         {
           "factor": "base_STATE_TAX_LIEN",
           "delta": 45
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -343532,7 +343110,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245690",
-      "scored_lead_id": "scored_b0651773576bf2da",
+      "scored_lead_id": "scored_731b00807c1a5d11",
       "primary_parcel_id": null,
       "display_address": "111 E. 17th Street, TX",
       "display_address_street": "111 E. 17th Street",
@@ -343541,8 +343119,8 @@
       "display_address_zip": null,
       "display_owner": "state_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 50,
-      "display_tier": "Workable",
+      "display_score": 45,
+      "display_tier": "Low",
       "display_patterns": [
         "tax"
       ],
@@ -343586,10 +343164,6 @@
         {
           "factor": "base_STATE_TAX_LIEN",
           "delta": 45
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -343609,7 +343183,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245691",
-      "scored_lead_id": "scored_f731073fe5fb800a",
+      "scored_lead_id": "scored_5647eab817c86e9e",
       "primary_parcel_id": null,
       "display_address": "111 E. 17th Street, TX",
       "display_address_street": "111 E. 17th Street",
@@ -343618,8 +343192,8 @@
       "display_address_zip": null,
       "display_owner": "state_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 50,
-      "display_tier": "Workable",
+      "display_score": 45,
+      "display_tier": "Low",
       "display_patterns": [
         "tax"
       ],
@@ -343663,10 +343237,6 @@
         {
           "factor": "base_STATE_TAX_LIEN",
           "delta": 45
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -343686,7 +343256,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245704",
-      "scored_lead_id": "scored_2e6c3963b5176ff5",
+      "scored_lead_id": "scored_6ecb7aedeed61c52",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -343695,7 +343265,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -343736,12 +343306,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -343759,7 +343324,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245714",
-      "scored_lead_id": "scored_662f545eba42f879",
+      "scored_lead_id": "scored_d6136ae99d9e0457",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -343768,7 +343333,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -343809,12 +343374,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -343832,7 +343392,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245717",
-      "scored_lead_id": "scored_688436039e474009",
+      "scored_lead_id": "scored_953901ca6a0f0fcf",
       "primary_parcel_id": null,
       "display_address": "232 ALTO DR, GARLAND (DALLAS CO), TX",
       "display_address_street": "232 ALTO DR",
@@ -343841,7 +343401,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -343884,12 +343444,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -343907,7 +343462,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245744",
-      "scored_lead_id": "scored_d97c25d3d1e638bd",
+      "scored_lead_id": "scored_0d7ce3f35ab21f69",
       "primary_parcel_id": null,
       "display_address": "702 DONLEE RD, LANCASTER, TX",
       "display_address_street": "702 DONLEE RD",
@@ -343916,7 +343471,7 @@
       "display_address_zip": null,
       "display_owner": "appointment_of_substitute_trustee against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "foreclosure"
@@ -343957,12 +343512,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
@@ -343980,7 +343530,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245784",
-      "scored_lead_id": "scored_7228312486f1559b",
+      "scored_lead_id": "scored_6a31f4f6329dcd2a",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -343989,7 +343539,7 @@
       "display_address_zip": null,
       "display_owner": "trustees_deed_upon_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
@@ -344034,10 +343584,6 @@
         {
           "factor": "base_TRUSTEES_DEED_UPON_SALE",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -344057,7 +343603,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245805",
-      "scored_lead_id": "scored_eef31ae37ef6f9d7",
+      "scored_lead_id": "scored_df2a84933c3e6907",
       "primary_parcel_id": null,
       "display_address": "05164 on the docket of the Court, rendered a judg, TX",
       "display_address_street": "05164 on the docket of the Court, rendered a judg",
@@ -344066,8 +343612,8 @@
       "display_address_zip": null,
       "display_owner": "HAVILON LLC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -344111,10 +343657,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -344131,7 +343673,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245827",
-      "scored_lead_id": "scored_8fa3e95e3b7c5073",
+      "scored_lead_id": "scored_139a00bcb0b85bc0",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -344140,8 +343682,8 @@
       "display_address_zip": null,
       "display_owner": "MEADOW SPRINGS HOMEOWNERS ASSOCIATION INC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -344185,10 +343727,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -344205,7 +343743,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245865",
-      "scored_lead_id": "scored_882752909ba8d981",
+      "scored_lead_id": "scored_6029120382255dbb",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -344214,8 +343752,8 @@
       "display_address_zip": null,
       "display_owner": "BOYD TANGELA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -344259,10 +343797,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -344279,7 +343813,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245895",
-      "scored_lead_id": "scored_3fa6e6edf97e4c27",
+      "scored_lead_id": "scored_6201d362611e2875",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -344288,8 +343822,8 @@
       "display_address_zip": null,
       "display_owner": "CHAVEZ ANNA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "lien"
       ],
@@ -344333,10 +343867,6 @@
         {
           "factor": "base_JUDGMENT_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -344353,7 +343883,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245934",
-      "scored_lead_id": "scored_03a3838795913bcd",
+      "scored_lead_id": "scored_ef81cb6eafe9e437",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -344362,8 +343892,8 @@
       "display_address_zip": null,
       "display_owner": "RESIDENCES OF CREEK HOLLOW HOMEOWNERS ASSOCIATION INC",
       "display_owner_type": "ENTITY",
-      "display_score": 35,
-      "display_tier": "Low",
+      "display_score": 30,
+      "display_tier": "Archive",
       "display_patterns": [
         "code"
       ],
@@ -344407,10 +343937,6 @@
         {
           "factor": "base_MUNICIPAL_LIEN",
           "delta": 30
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -344427,7 +343953,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245942",
-      "scored_lead_id": "scored_e3d78c77b8d7cef7",
+      "scored_lead_id": "scored_db162f24418a85f3",
       "primary_parcel_id": null,
       "display_address": "2020 Park Place Blvd Apt. 210, Bedford, TX",
       "display_address_street": "2020 Park Place Blvd Apt. 210, Bedford",
@@ -344436,7 +343962,7 @@
       "display_address_zip": null,
       "display_owner": "DELOSSANTOS AGUSTIN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 60,
+      "display_score": 55,
       "display_tier": "Workable",
       "display_patterns": [
         "estate"
@@ -344481,10 +344007,6 @@
         {
           "factor": "base_AFFIDAVIT_OF_HEIRSHIP",
           "delta": 55
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -344504,7 +344026,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600245951",
-      "scored_lead_id": "scored_5ad38430c43d1d8b",
+      "scored_lead_id": "scored_cf9c7868a80e1e70",
       "primary_parcel_id": null,
       "display_address": "801 S DENTON TAP RD, COPPELL (DALLAS CO), TX",
       "display_address_street": "801 S DENTON TAP RD",
@@ -344513,7 +344035,7 @@
       "display_address_zip": null,
       "display_owner": "transfer_of_tax_lien against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 5,
+      "display_score": 0,
       "display_tier": "Archive",
       "display_patterns": [
         "tax"
@@ -344554,12 +344076,7 @@
       "display_years_tax_delinquent": null,
       "display_match_confidence": 0,
       "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
+      "score_reasons": [],
       "evidence_ids": [],
       "primary_event_date": "2026-11-17",
       "review_flags": [
