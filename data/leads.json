@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:15:21Z",
+  "generated_at": "2026-12-25T20:28:57Z",
   "build_label": "PARTIAL_BUILD",
   "mode": "full_rebuild",
   "county": "Dallas",
@@ -36,8 +36,8 @@
     "Archive": 1009,
     "Hot": 2,
     "Low": 244,
-    "Strong": 430,
-    "Workable": 3221
+    "Strong": 383,
+    "Workable": 3268
   },
   "deal_path_distribution": {
     "messy_title": 58,
@@ -1740,7 +1740,7 @@
     },
     {
       "lead_id": "lead_parcel_00000141595000000",
-      "scored_lead_id": "scored_4a7eea80979e5816",
+      "scored_lead_id": "scored_eb1055e100bdeec5",
       "primary_parcel_id": "00000141595000000",
       "display_address": "1837 SOUTH BLVD, DALLAS, TX",
       "display_address_street": "1837 SOUTH BLVD",
@@ -1749,8 +1749,8 @@
       "display_address_zip": null,
       "display_owner": "PERFORMA CAPITAL LLC",
       "display_owner_type": "ENTITY",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -1796,10 +1796,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -2253,7 +2249,7 @@
     },
     {
       "lead_id": "lead_parcel_00000143095000000",
-      "scored_lead_id": "scored_f670bdb9942803cb",
+      "scored_lead_id": "scored_e74b50cc2749e5a2",
       "primary_parcel_id": "00000143095000000",
       "display_address": "1808 WARREN AVE, DALLAS, TX",
       "display_address_street": "1808 WARREN AVE",
@@ -2262,8 +2258,8 @@
       "display_address_zip": null,
       "display_owner": "FOUR HANDS ENTERPRISE INC",
       "display_owner_type": "ENTITY",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -2307,10 +2303,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -5384,7 +5376,7 @@
     },
     {
       "lead_id": "lead_parcel_00000162865000000",
-      "scored_lead_id": "scored_8c880b854347abf1",
+      "scored_lead_id": "scored_c8f151b6897d696e",
       "primary_parcel_id": "00000162865000000",
       "display_address": "5306 PARRY AVE, DALLAS, TX",
       "display_address_street": "5306 PARRY AVE",
@@ -5393,8 +5385,8 @@
       "display_address_zip": null,
       "display_owner": "GAMEZ ROSALIO",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -5438,10 +5430,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -14650,7 +14638,7 @@
     },
     {
       "lead_id": "lead_parcel_00000208930000000",
-      "scored_lead_id": "scored_0d4fce73d0233605",
+      "scored_lead_id": "scored_ec1a49c1071c91fb",
       "primary_parcel_id": "00000208930000000",
       "display_address": "2411 WYCLIFF AVE, DALLAS, TX",
       "display_address_street": "2411 WYCLIFF AVE",
@@ -14659,8 +14647,8 @@
       "display_address_zip": null,
       "display_owner": "DO ANDREW",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -14704,10 +14692,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -19187,7 +19171,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752232504",
       "display_owner_mailing": "3534 CULVER ST, DALLAS, TX 75223-2504",
-      "display_years_tax_delinquent": 10.6,
+      "display_years_tax_delinquent": 10.7,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -19263,7 +19247,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "762277541",
       "display_owner_mailing": "1421 BRISTOL LN, PROVIDNCE VLG, TX 76227-7541",
-      "display_years_tax_delinquent": 28.6,
+      "display_years_tax_delinquent": 28.7,
       "display_match_confidence": 0,
       "stack_depth": 2,
       "score_reasons": [
@@ -34995,7 +34979,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752150000",
       "display_owner_mailing": "2845 FROST AVE, DALLAS, TX 75215-0000",
-      "display_years_tax_delinquent": 14.6,
+      "display_years_tax_delinquent": 14.7,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -43544,7 +43528,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752356011",
       "display_owner_mailing": "1327 SLEEPY HOLLOW DR, DALLAS, TX 75235-6011",
-      "display_years_tax_delinquent": 11.6,
+      "display_years_tax_delinquent": 11.7,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -52560,7 +52544,7 @@
     },
     {
       "lead_id": "lead_parcel_00000471235000000",
-      "scored_lead_id": "scored_ae209bce7589349f",
+      "scored_lead_id": "scored_d1c756399ee25367",
       "primary_parcel_id": "00000471235000000",
       "display_address": "727 HOKE SMITH DR, DALLAS, TX",
       "display_address_street": "727 HOKE SMITH DR",
@@ -52569,8 +52553,8 @@
       "display_address_zip": null,
       "display_owner": "TEAM MVP SILENT PARTNER LLC",
       "display_owner_type": "ENTITY",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -52616,10 +52600,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -52834,7 +52814,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752243360",
       "display_owner_mailing": "3207 GARAPAN DR, DALLAS, TX 75224-3360",
-      "display_years_tax_delinquent": 4.6,
+      "display_years_tax_delinquent": 4.7,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -74875,7 +74855,7 @@
     },
     {
       "lead_id": "lead_parcel_00000630418000000",
-      "scored_lead_id": "scored_ca3e335155215f98",
+      "scored_lead_id": "scored_0a213ee6b291dee6",
       "primary_parcel_id": "00000630418000000",
       "display_address": "2616 MOSSGLEN DR, DALLAS, TX",
       "display_address_street": "2616 MOSSGLEN DR",
@@ -74884,8 +74864,8 @@
       "display_address_zip": null,
       "display_owner": "JENNINGS IVE D",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -74929,10 +74909,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -76891,7 +76867,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752410000",
       "display_owner_mailing": "5818 JOHNSON LN, DALLAS, TX 75241-0000",
-      "display_years_tax_delinquent": 21.6,
+      "display_years_tax_delinquent": 21.7,
       "display_match_confidence": 0,
       "stack_depth": 2,
       "score_reasons": [
@@ -77265,7 +77241,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752274078",
       "display_owner_mailing": "7835 MILITARY PKWY APT 213, DALLAS, TX 75227-4078",
-      "display_years_tax_delinquent": 21.6,
+      "display_years_tax_delinquent": 21.7,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -78532,7 +78508,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "787174761",
       "display_owner_mailing": "9800 SPECTRUM DR, AUSTIN, TX 78717-4761",
-      "display_years_tax_delinquent": 21.6,
+      "display_years_tax_delinquent": 21.7,
       "display_match_confidence": 0,
       "stack_depth": 2,
       "score_reasons": [
@@ -95552,7 +95528,7 @@
     },
     {
       "lead_id": "lead_parcel_00000746368000000",
-      "scored_lead_id": "scored_b764d0e3d0438017",
+      "scored_lead_id": "scored_15308c9641330cb1",
       "primary_parcel_id": "00000746368000000",
       "display_address": "7908 SILVERDALE DR, DALLAS, TX",
       "display_address_street": "7908 SILVERDALE DR",
@@ -95561,8 +95537,8 @@
       "display_address_zip": null,
       "display_owner": "GONZALEZ RYAN TANNER",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -95606,10 +95582,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -105520,7 +105492,7 @@
     },
     {
       "lead_id": "lead_parcel_00000799888590000",
-      "scored_lead_id": "scored_d52a62360c138123",
+      "scored_lead_id": "scored_f93f70e927b73e84",
       "primary_parcel_id": "00000799888590000",
       "display_address": "15906 COOLWOOD DR, DALLAS, TX",
       "display_address_street": "15906 COOLWOOD DR",
@@ -105529,8 +105501,8 @@
       "display_address_zip": null,
       "display_owner": "BURNS CRISSY A",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -105574,10 +105546,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -110146,7 +110114,7 @@
     },
     {
       "lead_id": "lead_parcel_00000820492560000",
-      "scored_lead_id": "scored_bb948b1372fd2520",
+      "scored_lead_id": "scored_05e534e7c36620fa",
       "primary_parcel_id": "00000820492560000",
       "display_address": "10201 SUNRIDGE TRL, DALLAS, TX",
       "display_address_street": "10201 SUNRIDGE TRL",
@@ -110155,8 +110123,8 @@
       "display_address_zip": null,
       "display_owner": "MALIK SALMAN J",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -110200,10 +110168,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -116350,7 +116314,7 @@
     },
     {
       "lead_id": "lead_parcel_0075700A000090000",
-      "scored_lead_id": "scored_6b43c99abec5bd47",
+      "scored_lead_id": "scored_c36bdd94b7742e4c",
       "primary_parcel_id": "0075700A000090000",
       "display_address": "7445 HUNTERS RUN CT, DALLAS, TX",
       "display_address_street": "7445 HUNTERS RUN CT",
@@ -116359,8 +116323,8 @@
       "display_address_zip": null,
       "display_owner": "MAXEY VICKIE R",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -116404,10 +116368,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -117061,7 +117021,7 @@
     },
     {
       "lead_id": "lead_parcel_007790000B0180000",
-      "scored_lead_id": "scored_570c1adcc8d3a13d",
+      "scored_lead_id": "scored_1426f47fef21b3bb",
       "primary_parcel_id": "007790000B0180000",
       "display_address": "542 DELPHINIUM DR, DALLAS, TX",
       "display_address_street": "542 DELPHINIUM DR",
@@ -117070,8 +117030,8 @@
       "display_address_zip": null,
       "display_owner": "MEDINA LILIA A &",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -117115,10 +117075,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -127483,7 +127439,7 @@
     },
     {
       "lead_id": "lead_parcel_160206900Q10B0000",
-      "scored_lead_id": "scored_6ca08e52da2c7505",
+      "scored_lead_id": "scored_22abbcb8fe08941f",
       "primary_parcel_id": "160206900Q10B0000",
       "display_address": "437 JUSTICE DR, CEDAR HILL, TX",
       "display_address_street": "437 JUSTICE DR",
@@ -127492,8 +127448,8 @@
       "display_address_zip": null,
       "display_owner": "PATE DARLENE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -127537,10 +127493,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -128977,7 +128929,7 @@
     },
     {
       "lead_id": "lead_parcel_160425500M0030000",
-      "scored_lead_id": "scored_2af389970579d395",
+      "scored_lead_id": "scored_8939481419f722de",
       "primary_parcel_id": "160425500M0030000",
       "display_address": "1105 GROUNDS RD, CEDAR HILL, TX",
       "display_address_street": "1105 GROUNDS RD",
@@ -128986,8 +128938,8 @@
       "display_address_zip": null,
       "display_owner": "MAYES RANDY",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -129033,10 +128985,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -133152,7 +133100,7 @@
     },
     {
       "lead_id": "lead_parcel_200795500C0310000",
-      "scored_lead_id": "scored_800e0d5561e4b479",
+      "scored_lead_id": "scored_ce20f711293b2b5c",
       "primary_parcel_id": "200795500C0310000",
       "display_address": "1131 WENTWOOD DR, DESOTO, TX",
       "display_address_street": "1131 WENTWOOD DR",
@@ -133161,8 +133109,8 @@
       "display_address_zip": null,
       "display_owner": "BEACHUM ANITHA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -133206,10 +133154,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -135969,7 +135913,7 @@
     },
     {
       "lead_id": "lead_parcel_22048500120100000",
-      "scored_lead_id": "scored_0e772eaea0cde278",
+      "scored_lead_id": "scored_bffe9a0892f7635c",
       "primary_parcel_id": "22048500120100000",
       "display_address": "310 BLUEBERRY DR, DUNCANVILLE, TX",
       "display_address_street": "310 BLUEBERRY DR",
@@ -135978,8 +135922,8 @@
       "display_address_zip": null,
       "display_owner": "GONZALEZ JACOB &",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -136023,10 +135967,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -136818,7 +136758,7 @@
     },
     {
       "lead_id": "lead_parcel_22131500010210000",
-      "scored_lead_id": "scored_c58f2eae69dfe99e",
+      "scored_lead_id": "scored_939fcb2e1274ee3b",
       "primary_parcel_id": "22131500010210000",
       "display_address": "1707 SHANNON DR, DUNCANVILLE, TX",
       "display_address_street": "1707 SHANNON DR",
@@ -136827,8 +136767,8 @@
       "display_address_zip": null,
       "display_owner": "SAUCEDO RICARDO JR & MARITZA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -136872,10 +136812,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -140916,7 +140852,7 @@
     },
     {
       "lead_id": "lead_parcel_26209500010240000",
-      "scored_lead_id": "scored_b15283426e312a40",
+      "scored_lead_id": "scored_4f2147ed63920b8b",
       "primary_parcel_id": "26209500010240000",
       "display_address": "1610 DAVIS BLVD, GARLAND (DALLAS CO), TX",
       "display_address_street": "1610 DAVIS BLVD",
@@ -140925,8 +140861,8 @@
       "display_address_zip": null,
       "display_owner": "JOAQUIN JOSE ASCENCION &",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -140970,10 +140906,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -142543,7 +142475,7 @@
     },
     {
       "lead_id": "lead_parcel_26337500010120000",
-      "scored_lead_id": "scored_85114ebe2f7ff98e",
+      "scored_lead_id": "scored_7c14e1faf9014acc",
       "primary_parcel_id": "26337500010120000",
       "display_address": "321 FIELDSIDE DR, GARLAND (DALLAS CO), TX",
       "display_address_street": "321 FIELDSIDE DR",
@@ -142552,8 +142484,8 @@
       "display_address_zip": null,
       "display_owner": "ORELLANA ANGELICA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -142597,10 +142529,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -145916,7 +145844,7 @@
     },
     {
       "lead_id": "lead_parcel_26572600070160000",
-      "scored_lead_id": "scored_24990cbcfc1d49e2",
+      "scored_lead_id": "scored_d5c188eff7f54ff1",
       "primary_parcel_id": "26572600070160000",
       "display_address": "1821 CRIPPLE CREEK DR, GARLAND (DALLAS CO), TX",
       "display_address_street": "1821 CRIPPLE CREEK DR",
@@ -145925,8 +145853,8 @@
       "display_address_zip": null,
       "display_owner": "GOLSBY JR KENNETH WAYNE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -145970,10 +145898,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -158639,7 +158563,7 @@
     },
     {
       "lead_id": "lead_parcel_320970600B0250000",
-      "scored_lead_id": "scored_604e313542d7bad2",
+      "scored_lead_id": "scored_bc2cd930c2320fe5",
       "primary_parcel_id": "320970600B0250000",
       "display_address": "4900 EMPIRE WAY, IRVING, TX",
       "display_address_street": "4900 EMPIRE WAY",
@@ -158648,8 +158572,8 @@
       "display_address_zip": null,
       "display_owner": "FAROOQ SAADI",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -158696,10 +158620,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -160091,7 +160011,7 @@
     },
     {
       "lead_id": "lead_parcel_322317000A0110000",
-      "scored_lead_id": "scored_77e45d328ac544f3",
+      "scored_lead_id": "scored_0789120828cb2784",
       "primary_parcel_id": "322317000A0110000",
       "display_address": "1103 CHRISTOPHER CT, IRVING, TX",
       "display_address_street": "1103 CHRISTOPHER CT",
@@ -160100,8 +160020,8 @@
       "display_address_zip": null,
       "display_owner": "WINANS KIM A",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -160145,10 +160065,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -160238,7 +160154,7 @@
     },
     {
       "lead_id": "lead_parcel_322595900Q0190000",
-      "scored_lead_id": "scored_2ce82b45c0118133",
+      "scored_lead_id": "scored_28f294020ceb6e7b",
       "primary_parcel_id": "322595900Q0190000",
       "display_address": "775 LAGUNA, IRVING, TX",
       "display_address_street": "775 LAGUNA",
@@ -160247,8 +160163,8 @@
       "display_address_zip": null,
       "display_owner": "GOLDENROD LLC",
       "display_owner_type": "ENTITY",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -160294,10 +160210,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -175731,7 +175643,7 @@
     },
     {
       "lead_id": "lead_parcel_38111000040300000",
-      "scored_lead_id": "scored_fc604f260fad29dd",
+      "scored_lead_id": "scored_63530dda263dc510",
       "primary_parcel_id": "38111000040300000",
       "display_address": "1907 APACHE TRL, MESQUITE (DALLAS CO), TX",
       "display_address_street": "1907 APACHE TRL",
@@ -175740,8 +175652,8 @@
       "display_address_zip": null,
       "display_owner": "TINOCO GERARDO",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -175785,10 +175697,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -178052,7 +177960,7 @@
     },
     {
       "lead_id": "lead_parcel_38159550010190000",
-      "scored_lead_id": "scored_c40c7f6efb8c1ced",
+      "scored_lead_id": "scored_5cab9a62b8480121",
       "primary_parcel_id": "38159550010190000",
       "display_address": "2720 BRANCH HOLLOW DR, MESQUITE (DALLAS CO), TX",
       "display_address_street": "2720 BRANCH HOLLOW DR",
@@ -178061,8 +177969,8 @@
       "display_address_zip": null,
       "display_owner": "JACKSON JESSE & AMANDA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -178108,10 +178016,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -184162,7 +184066,7 @@
     },
     {
       "lead_id": "lead_parcel_440106000A0210000",
-      "scored_lead_id": "scored_26fcccaa14b33012",
+      "scored_lead_id": "scored_b3012468c0156a45",
       "primary_parcel_id": "440106000A0210000",
       "display_address": "2201 TANGLERIDGE LN, ROWLETT (DALLAS CO), TX",
       "display_address_street": "2201 TANGLERIDGE LN",
@@ -184171,8 +184075,8 @@
       "display_address_zip": null,
       "display_owner": "BLEVINS MARILYN",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -184216,10 +184120,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -192563,7 +192463,7 @@
     },
     {
       "lead_id": "lead_parcel_60097500450010000",
-      "scored_lead_id": "scored_e0aa39daaa6aac7c",
+      "scored_lead_id": "scored_2608cdee4804d151",
       "primary_parcel_id": "60097500450010000",
       "display_address": "1302 N CEDAR RIDGE DR, DUNCANVILLE, TX",
       "display_address_street": "1302 N CEDAR RIDGE DR",
@@ -192572,8 +192472,8 @@
       "display_address_zip": null,
       "display_owner": "RIVERA CELIA & DEMETRIO ULLOA SR &",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -192617,10 +192517,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -199553,7 +199449,7 @@
     },
     {
       "lead_id": "lead_parcel_65077447510190100",
-      "scored_lead_id": "scored_422b824c34015bb4",
+      "scored_lead_id": "scored_43090c5f22134255",
       "primary_parcel_id": "65077447510190100",
       "display_address": "1115 S UHL RD, DESOTO, TX",
       "display_address_street": "1115 S UHL RD",
@@ -199562,8 +199458,8 @@
       "display_address_zip": null,
       "display_owner": "MORGAN HEATHER LYNN WAGNER",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -199607,10 +199503,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -210517,7 +210409,7 @@
     },
     {
       "lead_id": "lead_parcel_870013000O0440000",
-      "scored_lead_id": "scored_9c0eba35246f59a6",
+      "scored_lead_id": "scored_76d214f421bcece7",
       "primary_parcel_id": "870013000O0440000",
       "display_address": "1762 OVERLOOK DR, NO TOWN, TX",
       "display_address_street": "1762 OVERLOOK DR",
@@ -210526,8 +210418,8 @@
       "display_address_zip": null,
       "display_owner": "JACKSON LESSLY & SHARAIL",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -210571,10 +210463,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -223806,7 +223694,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752362016",
       "display_owner_mailing": "4630 MINT WAY, DALLAS, TX 75236-2016",
-      "display_years_tax_delinquent": 12.6,
+      "display_years_tax_delinquent": 12.7,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -267296,7 +267184,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003440",
-      "scored_lead_id": "scored_8b0b05273d4d9e59",
+      "scored_lead_id": "scored_d6f698d96cf1bb7c",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267305,8 +267193,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267350,10 +267238,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267373,7 +267257,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003447",
-      "scored_lead_id": "scored_2bd44e515c07794d",
+      "scored_lead_id": "scored_5870dd5bb8e3cedf",
       "primary_parcel_id": null,
       "display_address": "2621 QUAIL V LY, IRVING, TEXAS, 75060, TX",
       "display_address_street": "2621 QUAIL V LY, IRVING, TEXAS, 75060",
@@ -267382,8 +267266,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267427,10 +267311,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267450,7 +267330,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003455",
-      "scored_lead_id": "scored_683f8a61cc05c5e5",
+      "scored_lead_id": "scored_7a623c67255e4e3f",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267459,8 +267339,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267504,10 +267384,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267527,7 +267403,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003459",
-      "scored_lead_id": "scored_c95bacb2559ba143",
+      "scored_lead_id": "scored_a66ab7abcf3f7162",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267536,8 +267412,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267581,10 +267457,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267604,7 +267476,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003460",
-      "scored_lead_id": "scored_418db3ba05ddb7a4",
+      "scored_lead_id": "scored_4c6647bd3ac4a268",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267613,8 +267485,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267658,10 +267530,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267681,7 +267549,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003465",
-      "scored_lead_id": "scored_22da1f9d14868735",
+      "scored_lead_id": "scored_7b272059af3eddaf",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267690,8 +267558,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267735,10 +267603,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267758,7 +267622,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003466",
-      "scored_lead_id": "scored_266547543e066367",
+      "scored_lead_id": "scored_c7f708be2385b1ce",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267767,8 +267631,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267812,10 +267676,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267835,7 +267695,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003467",
-      "scored_lead_id": "scored_1af777abb44c91d8",
+      "scored_lead_id": "scored_952f8d37bfef66d5",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267844,8 +267704,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267889,10 +267749,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267912,7 +267768,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003468",
-      "scored_lead_id": "scored_61a03cba3f6cea2c",
+      "scored_lead_id": "scored_948b2879c8b7b68c",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267921,8 +267777,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267966,10 +267822,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267989,7 +267841,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003469",
-      "scored_lead_id": "scored_07a5fa000658e95d",
+      "scored_lead_id": "scored_9e9d42aac475322f",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267998,8 +267850,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268043,10 +267895,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268066,7 +267914,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003475",
-      "scored_lead_id": "scored_8fc37bedab117f18",
+      "scored_lead_id": "scored_7275df92e1449eb3",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268075,8 +267923,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268120,10 +267968,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268143,7 +267987,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003477",
-      "scored_lead_id": "scored_c403029e8583c969",
+      "scored_lead_id": "scored_5a44fc8e92923f36",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268152,8 +267996,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268197,10 +268041,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268220,7 +268060,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003479",
-      "scored_lead_id": "scored_ec80361483104d9b",
+      "scored_lead_id": "scored_e55cc26eb7e26c00",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268229,8 +268069,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268274,10 +268114,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268297,7 +268133,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003480",
-      "scored_lead_id": "scored_aec555c4da705469",
+      "scored_lead_id": "scored_5542cd2a52b84d96",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268306,8 +268142,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268351,10 +268187,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268374,7 +268206,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003481",
-      "scored_lead_id": "scored_cfa009f41aa6dc5c",
+      "scored_lead_id": "scored_fc3b8732ca0fca6d",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268383,8 +268215,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268428,10 +268260,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268451,7 +268279,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003482",
-      "scored_lead_id": "scored_cdff4e6144433925",
+      "scored_lead_id": "scored_0154bda8d9d36812",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268460,8 +268288,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268505,10 +268333,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268528,7 +268352,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003483",
-      "scored_lead_id": "scored_04631272f95bee31",
+      "scored_lead_id": "scored_dd38b53b98725c42",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268537,8 +268361,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268582,10 +268406,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268605,7 +268425,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003484",
-      "scored_lead_id": "scored_aed6a055a237b60e",
+      "scored_lead_id": "scored_7fe1a43ab61b0b8d",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268614,8 +268434,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268659,10 +268479,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -268682,7 +268498,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003485",
-      "scored_lead_id": "scored_8c20d3934cd82ef4",
+      "scored_lead_id": "scored_88c03ba19d37a48c",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -268691,8 +268507,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -268736,10 +268552,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
