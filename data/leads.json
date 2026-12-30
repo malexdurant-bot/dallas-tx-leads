@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T06:12:33Z",
+  "generated_at": "2026-12-30T06:13:35Z",
   "build_label": "PARTIAL_BUILD",
   "mode": "full_rebuild",
   "county": "Dallas",
   "state": "TX",
   "semantic_verdict": "NEEDS_OPERATOR_REVIEW",
-  "lead_total": 4890,
+  "lead_total": 4891,
   "enrichment_breakdown": {
-    "ENRICHED": 3909,
+    "ENRICHED": 3910,
     "UNENRICHED": 981
   },
   "pattern_counts": {
@@ -15,7 +15,7 @@
     "code": 103,
     "divorce": 22,
     "estate": 356,
-    "foreclosure": 818,
+    "foreclosure": 819,
     "lien": 767,
     "lis_pendens": 46,
     "tax": 3165,
@@ -26,7 +26,7 @@
     "out_of_state": 124
   },
   "stack_depth_distribution": {
-    "1": 4509,
+    "1": 4510,
     "2": 377,
     "3": 2,
     "6": 1,
@@ -37,11 +37,11 @@
     "Hot": 2,
     "Low": 244,
     "Strong": 380,
-    "Workable": 3255
+    "Workable": 3256
   },
   "deal_path_distribution": {
     "messy_title": 58,
-    "wholesale": 4890
+    "wholesale": 4891
   },
   "records": [
     {
@@ -129414,6 +129414,76 @@
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
         "https://taxsales.lgbs.com/api/property_sales/?uid=1011163399"
+      ],
+      "related_records": [],
+      "related_records_count": 0,
+      "has_related_records": false,
+      "related_records_checked": false
+    },
+    {
+      "lead_id": "lead_parcel_20001500011140000",
+      "scored_lead_id": "scored_a4aae0e1962daa89",
+      "primary_parcel_id": "20001500011140000",
+      "display_address": "205 TERRACE DR, DESOTO, TX",
+      "display_address_street": "205 TERRACE DR",
+      "display_address_city": "DESOTO",
+      "display_address_state": "TX",
+      "display_address_zip": null,
+      "display_owner": "SANCHEZ MARCELINA",
+      "display_owner_type": "INDIVIDUAL",
+      "display_score": 60,
+      "display_tier": "Workable",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_doc_types": [
+        "sheriff_sale"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_is_absentee_owner": false,
+      "display_is_out_of_state_owner": false,
+      "display_owner_mailing_address": "205 TERRACE DR",
+      "display_owner_mailing_city": "DESOTO",
+      "display_owner_mailing_state": "TX",
+      "display_owner_mailing_zip": "751155750",
+      "display_owner_mailing": "205 TERRACE DR, DESOTO, TX 75115-5750",
+      "display_years_tax_delinquent": 1.9,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_SHERIFF_SALE",
+          "delta": 60
+        }
+      ],
+      "evidence_ids": [],
+      "primary_event_date": null,
+      "review_flags": [],
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://taxsales.lgbs.com/api/property_sales/?uid=1010772436"
       ],
       "related_records": [],
       "related_records_count": 0,
