@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:16:46Z",
+  "generated_at": "2027-01-02T06:11:50Z",
   "build_label": "PARTIAL_BUILD",
   "mode": "full_rebuild",
   "county": "Dallas",
@@ -36,8 +36,8 @@
     "Archive": 1009,
     "Hot": 2,
     "Low": 244,
-    "Strong": 378,
-    "Workable": 3258
+    "Strong": 372,
+    "Workable": 3264
   },
   "deal_path_distribution": {
     "messy_title": 58,
@@ -4685,7 +4685,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752102511",
       "display_owner_mailing": "1913 JB JACKSON JR BLVD, DALLAS, TX 75210-2511",
-      "display_years_tax_delinquent": 26.7,
+      "display_years_tax_delinquent": 26.8,
       "display_match_confidence": 0,
       "stack_depth": 2,
       "score_reasons": [
@@ -20563,7 +20563,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "750822460",
       "display_owner_mailing": "3117 CEDAR RIDGE DR, RICHARDSON, TX 75082-2460",
-      "display_years_tax_delinquent": 1.2,
+      "display_years_tax_delinquent": 1.3,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -20635,7 +20635,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "750822460",
       "display_owner_mailing": "3117 CEDAR RIDGE DR, RICHARDSON, TX 75082-2460",
-      "display_years_tax_delinquent": 1.2,
+      "display_years_tax_delinquent": 1.3,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -38227,7 +38227,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752065430",
       "display_owner_mailing": "5832 PALM LN, DALLAS, TX 75206-5430",
-      "display_years_tax_delinquent": 3.2,
+      "display_years_tax_delinquent": 3.3,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -54618,7 +54618,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752166137",
       "display_owner_mailing": "915 GRINNELL ST, DALLAS, TX 75216-6137",
-      "display_years_tax_delinquent": 15.2,
+      "display_years_tax_delinquent": 15.3,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -55168,7 +55168,7 @@
     },
     {
       "lead_id": "lead_parcel_00000484366000000",
-      "scored_lead_id": "scored_9d851aee77eb13f1",
+      "scored_lead_id": "scored_c4690e5f6e34a6b6",
       "primary_parcel_id": "00000484366000000",
       "display_address": "5307 STRATTON DR, DALLAS, TX",
       "display_address_street": "5307 STRATTON DR",
@@ -55177,8 +55177,8 @@
       "display_address_zip": null,
       "display_owner": "HARRISON EARNESTINE",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -55222,10 +55222,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -66065,7 +66061,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752176250",
       "display_owner_mailing": "7406 GAYGLEN DR, DALLAS, TX 75217-6250",
-      "display_years_tax_delinquent": 14.7,
+      "display_years_tax_delinquent": 14.8,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -71787,7 +71783,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752034018",
       "display_owner_mailing": "720 LASALLE DR, DALLAS, TX 75203-4018",
-      "display_years_tax_delinquent": 10.2,
+      "display_years_tax_delinquent": 10.3,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -111527,7 +111523,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752535526",
       "display_owner_mailing": "2207 S WOODY RD, DALLAS, TX 75253-5526",
-      "display_years_tax_delinquent": 9.7,
+      "display_years_tax_delinquent": 9.8,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -121338,7 +121334,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "752547626",
       "display_owner_mailing": "UNKNOWN, DALLAS, TX 75254-7626",
-      "display_years_tax_delinquent": 34.7,
+      "display_years_tax_delinquent": 34.8,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -157261,7 +157257,7 @@
     },
     {
       "lead_id": "lead_parcel_32075500020180000",
-      "scored_lead_id": "scored_257345443717f1b2",
+      "scored_lead_id": "scored_370258c5c23b528a",
       "primary_parcel_id": "32075500020180000",
       "display_address": "1639 ARLINGTON DR, IRVING, TX",
       "display_address_street": "1639 ARLINGTON DR",
@@ -157270,8 +157266,8 @@
       "display_address_zip": null,
       "display_owner": "DIAZ AMALIA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -157315,10 +157311,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -163396,7 +163388,7 @@
     },
     {
       "lead_id": "lead_parcel_325482900A0030000",
-      "scored_lead_id": "scored_6e099f0196a17cf6",
+      "scored_lead_id": "scored_fe62678f7c9b9aa1",
       "primary_parcel_id": "325482900A0030000",
       "display_address": "4346 ANNESLEY LN, IRVING, TX",
       "display_address_street": "4346 ANNESLEY LN",
@@ -163405,8 +163397,8 @@
       "display_address_zip": null,
       "display_owner": "AMMAH CHARLES & VANESSA",
       "display_owner_type": "INDIVIDUAL",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -163450,10 +163442,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -168469,7 +168457,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "751462106",
       "display_owner_mailing": "1210 OAKBLUFF DR, LANCASTER, TX 75146-2106",
-      "display_years_tax_delinquent": 3.2,
+      "display_years_tax_delinquent": 3.3,
       "display_match_confidence": 0,
       "stack_depth": 2,
       "score_reasons": [
@@ -200772,7 +200760,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "750617697",
       "display_owner_mailing": "720 N BRITAIN RD, IRVING, TX 75061-7697",
-      "display_years_tax_delinquent": 10.2,
+      "display_years_tax_delinquent": 10.3,
       "display_match_confidence": 0,
       "stack_depth": 2,
       "score_reasons": [
@@ -203369,7 +203357,7 @@
       "display_owner_mailing_state": "TX",
       "display_owner_mailing_zip": "751595207",
       "display_owner_mailing": "241 BILINDSAY CV, SEAGOVILLE, TX 75159-5207",
-      "display_years_tax_delinquent": 3.2,
+      "display_years_tax_delinquent": 3.3,
       "display_match_confidence": 0,
       "stack_depth": 1,
       "score_reasons": [
@@ -267622,7 +267610,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003489",
-      "scored_lead_id": "scored_0bbda0e4d57a30e4",
+      "scored_lead_id": "scored_3b097949a5a788d3",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267631,8 +267619,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267676,10 +267664,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267699,7 +267683,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003490",
-      "scored_lead_id": "scored_2179059218ff8402",
+      "scored_lead_id": "scored_15ded2c3443f4890",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267708,8 +267692,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267753,10 +267737,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
@@ -267776,7 +267756,7 @@
     },
     {
       "lead_id": "lead_unresolved_202600003491",
-      "scored_lead_id": "scored_4169d71f91bdb3cf",
+      "scored_lead_id": "scored_0e87db1c05103f1f",
       "primary_parcel_id": null,
       "display_address": "",
       "display_address_street": null,
@@ -267785,8 +267765,8 @@
       "display_address_zip": null,
       "display_owner": "notice_of_substitute_trustee_sale against unidentified party",
       "display_owner_type": "UNKNOWN",
-      "display_score": 65,
-      "display_tier": "Strong",
+      "display_score": 60,
+      "display_tier": "Workable",
       "display_patterns": [
         "foreclosure"
       ],
@@ -267830,10 +267810,6 @@
         {
           "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
           "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
         }
       ],
       "evidence_ids": [],
